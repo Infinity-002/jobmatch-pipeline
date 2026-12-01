@@ -13,8 +13,6 @@ This is a general system built on public data. It makes no claims about any comp
 labelled **ESTIMATE**, and everything else was measured on one laptop (i5-1235U, 6 physical / 12 logical cores,
 8 GB RAM, WSL2).
 
-Built by me (Abhay S.) with AI coding assistance.
-
 ## Results at a glance
 
 | | Naive | Optimized | Result |
