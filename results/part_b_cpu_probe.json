@@ -1,0 +1,367 @@
+{
+  "runs": [
+    {
+      "listing": "3901901223",
+      "threads": 2,
+      "wall_s": 7.073509910000212,
+      "cpu_s": 13.969802223000002,
+      "peak_rss_kib": 1951444,
+      "out": {
+        "entities": {
+          "work arrangement (remote, hybrid or on-site)": [],
+          "seniority or experience level": [
+            {
+              "text": "Lead Supply Chain Project Management Specialist",
+              "confidence": 0.8838295936584473,
+              "start": 0,
+              "end": 47
+            }
+          ],
+          "salary or pay range": []
+        },
+        "work_mode": {
+          "label": "work location not stated",
+          "confidence": 0.9874728918075562
+        },
+        "seniority": {
+          "label": "lead or director level",
+          "confidence": 0.999792754650116
+        }
+      }
+    },
+    {
+      "listing": "3901901223",
+      "threads": 4,
+      "wall_s": 4.672943759000191,
+      "cpu_s": 18.598616589000002,
+      "peak_rss_kib": 1951444,
+      "out": {
+        "entities": {
+          "work arrangement (remote, hybrid or on-site)": [],
+          "seniority or experience level": [
+            {
+              "text": "Lead Supply Chain Project Management Specialist",
+              "confidence": 0.8838297128677368,
+              "start": 0,
+              "end": 47
+            }
+          ],
+          "salary or pay range": []
+        },
+        "work_mode": {
+          "label": "work location not stated",
+          "confidence": 0.9874728918075562
+        },
+        "seniority": {
+          "label": "lead or director level",
+          "confidence": 0.999792754650116
+        }
+      }
+    },
+    {
+      "listing": "3901666327",
+      "threads": 2,
+      "wall_s": 6.7950641509996785,
+      "cpu_s": 13.537439497000001,
+      "peak_rss_kib": 1951444,
+      "out": {
+        "entities": {
+          "work arrangement (remote, hybrid or on-site)": [],
+          "seniority or experience level": [],
+          "salary or pay range": [
+            {
+              "text": "competitive hourly rates",
+              "confidence": 0.8401675820350647,
+              "start": 198,
+              "end": 222
+            }
+          ]
+        },
+        "work_mode": {
+          "label": "fully remote work",
+          "confidence": 0.5570314526557922
+        },
+        "seniority": {
+          "label": "entry level junior",
+          "confidence": 0.28430333733558655
+        }
+      }
+    },
+    {
+      "listing": "3901666327",
+      "threads": 4,
+      "wall_s": 5.7160831070013955,
+      "cpu_s": 21.546561325,
+      "peak_rss_kib": 1951444,
+      "out": {
+        "entities": {
+          "work arrangement (remote, hybrid or on-site)": [],
+          "seniority or experience level": [],
+          "salary or pay range": [
+            {
+              "text": "competitive hourly rates",
+              "confidence": 0.8401675820350647,
+              "start": 198,
+              "end": 222
+            }
+          ]
+        },
+        "work_mode": {
+          "label": "fully remote work",
+          "confidence": 0.557031512260437
+        },
+        "seniority": {
+          "label": "entry level junior",
+          "confidence": 0.28430330753326416
+        }
+      }
+    },
+    {
+      "listing": "3902330665",
+      "threads": 2,
+      "wall_s": 6.32002307699986,
+      "cpu_s": 12.591897110000005,
+      "peak_rss_kib": 1951444,
+      "out": {
+        "entities": {
+          "work arrangement (remote, hybrid or on-site)": [],
+          "seniority or experience level": [
+            {
+              "text": "General Manager",
+              "confidence": 0.9974105954170227,
+              "start": 1689,
+              "end": 1704
+            },
+            {
+              "text": "Warehouse Manager",
+              "confidence": 0.968612790107727,
+              "start": 1751,
+              "end": 1768
+            }
+          ],
+          "salary or pay range": [
+            {
+              "text": "$21.00/hr",
+              "confidence": 0.9999463558197021,
+              "start": 141,
+              "end": 150
+            }
+          ]
+        },
+        "work_mode": {
+          "label": "fully remote work",
+          "confidence": 0.6903396248817444
+        },
+        "seniority": {
+          "label": "senior level",
+          "confidence": 0.9392217993736267
+        }
+      }
+    },
+    {
+      "listing": "3902330665",
+      "threads": 4,
+      "wall_s": 5.235596529000759,
+      "cpu_s": 20.777708692000004,
+      "peak_rss_kib": 1951444,
+      "out": {
+        "entities": {
+          "work arrangement (remote, hybrid or on-site)": [],
+          "seniority or experience level": [
+            {
+              "text": "General Manager",
+              "confidence": 0.9974105954170227,
+              "start": 1689,
+              "end": 1704
+            },
+            {
+              "text": "Warehouse Manager",
+              "confidence": 0.9686129093170166,
+              "start": 1751,
+              "end": 1768
+            }
+          ],
+          "salary or pay range": [
+            {
+              "text": "$21.00/hr",
+              "confidence": 0.9999463558197021,
+              "start": 141,
+              "end": 150
+            }
+          ]
+        },
+        "work_mode": {
+          "label": "fully remote work",
+          "confidence": 0.6903396248817444
+        },
+        "seniority": {
+          "label": "senior level",
+          "confidence": 0.9392217993736267
+        }
+      }
+    },
+    {
+      "listing": "3889288022",
+      "threads": 2,
+      "wall_s": 3.876272791001611,
+      "cpu_s": 7.76264802999998,
+      "peak_rss_kib": 1951444,
+      "out": {
+        "entities": {
+          "work arrangement (remote, hybrid or on-site)": [],
+          "seniority or experience level": [
+            {
+              "text": "ESH&Q Manager 5",
+              "confidence": 0.6268826723098755,
+              "start": 0,
+              "end": 15
+            },
+            {
+              "text": "ESH Manager",
+              "confidence": 0.5832189321517944,
+              "start": 1337,
+              "end": 1348
+            },
+            {
+              "text": "ESH Manager",
+              "confidence": 0.5300105810165405,
+              "start": 1548,
+              "end": 1559
+            }
+          ],
+          "salary or pay range": []
+        },
+        "work_mode": {
+          "label": "work location not stated",
+          "confidence": 0.6591054201126099
+        },
+        "seniority": {
+          "label": "senior level",
+          "confidence": 0.7856117486953735
+        }
+      }
+    },
+    {
+      "listing": "3889288022",
+      "threads": 4,
+      "wall_s": 2.778970686998946,
+      "cpu_s": 11.089420383000004,
+      "peak_rss_kib": 1951444,
+      "out": {
+        "entities": {
+          "work arrangement (remote, hybrid or on-site)": [],
+          "seniority or experience level": [
+            {
+              "text": "ESH&Q Manager 5",
+              "confidence": 0.6268828511238098,
+              "start": 0,
+              "end": 15
+            },
+            {
+              "text": "ESH Manager",
+              "confidence": 0.5832189917564392,
+              "start": 1337,
+              "end": 1348
+            },
+            {
+              "text": "ESH Manager",
+              "confidence": 0.5300106406211853,
+              "start": 1548,
+              "end": 1559
+            }
+          ],
+          "salary or pay range": []
+        },
+        "work_mode": {
+          "label": "work location not stated",
+          "confidence": 0.6591054201126099
+        },
+        "seniority": {
+          "label": "senior level",
+          "confidence": 0.7856117486953735
+        }
+      }
+    },
+    {
+      "listing": "3904035186",
+      "threads": 2,
+      "wall_s": 4.401349954998295,
+      "cpu_s": 8.817239319999999,
+      "peak_rss_kib": 1951444,
+      "out": {
+        "entities": {
+          "work arrangement (remote, hybrid or on-site)": [],
+          "seniority or experience level": [
+            {
+              "text": "OTCHS 1st shift",
+              "confidence": 0.5939133167266846,
+              "start": 795,
+              "end": 810
+            }
+          ],
+          "salary or pay range": []
+        },
+        "work_mode": {
+          "label": "on-site work",
+          "confidence": 0.9249317049980164
+        },
+        "seniority": {
+          "label": "entry level junior",
+          "confidence": 0.5643830299377441
+        }
+      }
+    },
+    {
+      "listing": "3904035186",
+      "threads": 4,
+      "wall_s": 3.001266489000045,
+      "cpu_s": 11.970296898000015,
+      "peak_rss_kib": 1951444,
+      "out": {
+        "entities": {
+          "work arrangement (remote, hybrid or on-site)": [],
+          "seniority or experience level": [
+            {
+              "text": "OTCHS 1st shift",
+              "confidence": 0.5939132571220398,
+              "start": 795,
+              "end": 810
+            }
+          ],
+          "salary or pay range": []
+        },
+        "work_mode": {
+          "label": "on-site work",
+          "confidence": 0.9249317049980164
+        },
+        "seniority": {
+          "label": "entry level junior",
+          "confidence": 0.5643830299377441
+        }
+      }
+    }
+  ],
+  "summary": {
+    "2": {
+      "median_wall_s": 6.32002307699986,
+      "range_wall_s": [
+        3.876272791001611,
+        7.073509910000212
+      ]
+    },
+    "4": {
+      "median_wall_s": 4.672943759000191,
+      "range_wall_s": [
+        2.778970686998946,
+        5.7160831070013955
+      ]
+    }
+  },
+  "loadavg": [
+    7.87255859375,
+    8.33642578125,
+    9.142578125
+  ],
+  "peak_rss_kib": 1951444,
+  "note": "Five alternating runs per thread count, same five real inputs, platform fields, CPU float32, shared machine."
+}

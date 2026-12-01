@@ -1,0 +1,179 @@
+{
+  "labellers": [
+    "agent1",
+    "agent2",
+    "agent3"
+  ],
+  "expected_labellers": [
+    "agent1",
+    "agent2",
+    "agent3"
+  ],
+  "complete": false,
+  "listings_labelled": {
+    "agent1": 300,
+    "agent2": 300,
+    "agent3": 300
+  },
+  "fields": {
+    "people_management": {
+      "n_fully_labelled": 299,
+      "fleiss_n_raters": 3,
+      "fleiss_kappa": 0.8754,
+      "pairwise_cohen": {
+        "agent1-agent2": 0.8596,
+        "agent1-agent3": 0.8742,
+        "agent2-agent3": 0.8945
+      },
+      "pairwise_n": {
+        "agent1-agent2": 299,
+        "agent1-agent3": 299,
+        "agent2-agent3": 300
+      },
+      "gold_n": 297,
+      "gold_dist": {
+        "ic": 218,
+        "manages_people": 60,
+        "unknown": 19
+      },
+      "gold_by_available_voters": {
+        "3": 296,
+        "2": 1
+      }
+    },
+    "on_call": {
+      "n_fully_labelled": 300,
+      "fleiss_n_raters": 3,
+      "fleiss_kappa": 0.9555,
+      "pairwise_cohen": {
+        "agent1-agent2": 0.9346,
+        "agent1-agent3": 1.0,
+        "agent2-agent3": 0.9346
+      },
+      "pairwise_n": {
+        "agent1-agent2": 300,
+        "agent1-agent3": 300,
+        "agent2-agent3": 300
+      },
+      "gold_n": 300,
+      "gold_dist": {
+        "unknown": 285,
+        "yes": 12,
+        "no": 3
+      },
+      "gold_by_available_voters": {
+        "3": 300
+      }
+    },
+    "travel_required": {
+      "n_fully_labelled": 300,
+      "fleiss_n_raters": 3,
+      "fleiss_kappa": 0.8819,
+      "pairwise_cohen": {
+        "agent1-agent2": 0.8609,
+        "agent1-agent3": 0.8791,
+        "agent2-agent3": 0.9057
+      },
+      "pairwise_n": {
+        "agent1-agent2": 300,
+        "agent1-agent3": 300,
+        "agent2-agent3": 300
+      },
+      "gold_n": 300,
+      "gold_dist": {
+        "yes": 96,
+        "unknown": 200,
+        "no": 4
+      },
+      "gold_by_available_voters": {
+        "3": 300
+      }
+    },
+    "relocation_required": {
+      "n_fully_labelled": 300,
+      "fleiss_n_raters": 3,
+      "fleiss_kappa": 0.9236,
+      "pairwise_cohen": {
+        "agent1-agent2": 0.9457,
+        "agent1-agent3": 0.9395,
+        "agent2-agent3": 0.8855
+      },
+      "pairwise_n": {
+        "agent1-agent2": 300,
+        "agent1-agent3": 300,
+        "agent2-agent3": 300
+      },
+      "gold_n": 300,
+      "gold_dist": {
+        "unknown": 291,
+        "yes": 9
+      },
+      "gold_by_available_voters": {
+        "3": 300
+      }
+    },
+    "customer_facing": {
+      "n_fully_labelled": 300,
+      "fleiss_n_raters": 3,
+      "fleiss_kappa": 0.86,
+      "pairwise_cohen": {
+        "agent1-agent2": 0.8537,
+        "agent1-agent3": 0.8344,
+        "agent2-agent3": 0.8934
+      },
+      "pairwise_n": {
+        "agent1-agent2": 300,
+        "agent1-agent3": 300,
+        "agent2-agent3": 300
+      },
+      "gold_n": 300,
+      "gold_dist": {
+        "yes": 186,
+        "unknown": 114
+      },
+      "gold_by_available_voters": {
+        "3": 300
+      }
+    }
+  },
+  "input_files": {
+    "agent1_00.jsonl": {
+      "lines": 151,
+      "unusable_lines": 0,
+      "invalid_fields": {
+        "people_management": 1
+      },
+      "sha256": "425088b060018c14d3cd45362cb4e4974a8b89c3f77e115e3ef1d493cea6a346"
+    },
+    "agent1_01.jsonl": {
+      "lines": 149,
+      "unusable_lines": 0,
+      "invalid_fields": {},
+      "sha256": "446f681891ba03c308ae281bdf336d03fde4d78a06d9a8171b5f5f1b158555e7"
+    },
+    "agent2_00.jsonl": {
+      "lines": 151,
+      "unusable_lines": 0,
+      "invalid_fields": {},
+      "sha256": "895247179f39dd2e4cb77984b6fa085336ef56160cc000d283562c623a59dbe1"
+    },
+    "agent2_01.jsonl": {
+      "lines": 149,
+      "unusable_lines": 0,
+      "invalid_fields": {},
+      "sha256": "f12cc4b149fa330f098fa838f6a530750f1a473621e5f24681739aeba57af907"
+    },
+    "agent3_00.jsonl": {
+      "lines": 151,
+      "unusable_lines": 0,
+      "invalid_fields": {},
+      "sha256": "66c11dc03b9317de54fdc460923dca67b33ae66e008c71dc52575a91159eba3e"
+    },
+    "agent3_01.jsonl": {
+      "lines": 149,
+      "unusable_lines": 0,
+      "invalid_fields": {},
+      "sha256": "30e7c013a2890e8db73b67adc6e28e30f91df748df774079650537c4e3071192"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+Cheap tiers on all 300 labelled listings
+cheap sample 0/300
+cheap sample 25/300
+cheap sample 50/300
+cheap sample 75/300
+cheap sample 100/300
+cheap sample 125/300
+cheap sample 150/300
+cheap sample 175/300
+cheap sample 200/300
+cheap sample 225/300
+cheap sample 250/300
+cheap sample 275/300
+Paired cascade and all-fields baseline on test_eval (n=45/150)
+test 0/45 baseline_completed=1
+test 10/45 baseline_completed=11
+test 20/45 baseline_completed=21
+test 30/45 baseline_completed=31
+test 40/45 baseline_completed=41
+Cheap tiers and capped LLM on uniform 1000-listing holdout
+large 0/1000 t3_attempts=1
+large 50/1000 t3_attempts=5
+large 100/1000 t3_attempts=5
+large 150/1000 t3_attempts=5
+large 200/1000 t3_attempts=5
+large 250/1000 t3_attempts=5
+large 300/1000 t3_attempts=5
+large 350/1000 t3_attempts=5
+large 400/1000 t3_attempts=5
+large 450/1000 t3_attempts=5
+large 500/1000 t3_attempts=5
+large 550/1000 t3_attempts=5
+large 600/1000 t3_attempts=5
+large 650/1000 t3_attempts=5
+large 700/1000 t3_attempts=5
+large 750/1000 t3_attempts=5
+large 800/1000 t3_attempts=5
+large 850/1000 t3_attempts=5
+large 900/1000 t3_attempts=5
+large 950/1000 t3_attempts=5
+Wrote results/part_b.md and .json

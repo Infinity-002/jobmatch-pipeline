@@ -1,0 +1,12 @@
+{
+  "polars": "2.2.0",
+  "duckdb": "2.0.1",
+  "pyarrow": "26.0.1",
+  "gliner2": "2.2.0",
+  "groq": "1.7.0",
+  "numpy": "2.5.5",
+  "torch": "2.15.0+cpu",
+  "matplotlib": "3.11.2",
+  "pytest": "9.2.0",
+  "ruff": "0.17.6"
+}

@@ -1,0 +1,54 @@
+{
+  "n_val_listings": 10,
+  "seed": 20261201,
+  "new_tokens_used": 7773,
+  "trim_prompt_tokens_per_listing": 882.7,
+  "focus_prompt_tokens_per_listing": 643.2,
+  "trim_completion_tokens_per_listing": 150.9,
+  "focus_completion_tokens_per_listing": 134.1,
+  "total_labelled_escalated_decisions": 21,
+  "trim_agreement": 0.42857142857142855,
+  "focus_agreement": 0.38095238095238093,
+  "per_field": {
+    "work_mode": {
+      "n": 7,
+      "trim_ok": 4,
+      "focus_ok": 3
+    },
+    "people_management": {
+      "n": 2,
+      "trim_ok": 0,
+      "focus_ok": 0
+    },
+    "on_call": {
+      "n": 0,
+      "trim_ok": 0,
+      "focus_ok": 0
+    },
+    "travel_required": {
+      "n": 2,
+      "trim_ok": 2,
+      "focus_ok": 2
+    },
+    "relocation_required": {
+      "n": 1,
+      "trim_ok": 0,
+      "focus_ok": 0
+    },
+    "customer_facing": {
+      "n": 3,
+      "trim_ok": 3,
+      "focus_ok": 3
+    },
+    "seniority": {
+      "n": 5,
+      "trim_ok": 0,
+      "focus_ok": 0
+    },
+    "salary_range": {
+      "n": 1,
+      "trim_ok": 0,
+      "focus_ok": 0
+    }
+  }
+}

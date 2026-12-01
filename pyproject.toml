@@ -1,0 +1,36 @@
+[project]
+name = "jobmatch-pipeline"
+version = "0.1.0"
+description = "Fast nightly job-listing pipeline, hidden-field extraction cascade, injection-safe resume intake"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "polars", "duckdb", "pyarrow", "xxhash",
+  "extruct", "selectolax", "beautifulsoup4", "lxml",
+  "datasketch",
+  "fastembed", "sentence-transformers", "hnswlib",
+  "gliner2",
+  "groq", "instructor", "pydantic",
+  "pymupdf",
+  "matplotlib", "httpx", "tqdm",
+  "torch",
+]
+
+[dependency-groups]
+dev = ["pytest", "ruff"]
+
+[tool.uv]
+package = false
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+
+[tool.ruff]
+line-length = 110
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,4472 @@
+{
+  "date": "2026-12-01",
+  "labels": {
+    "labellers": [
+      "agent3",
+      "agent1",
+      "agent2"
+    ],
+    "expected_labellers": [
+      "agent1",
+      "agent2",
+      "agent3"
+    ],
+    "complete": false,
+    "listings_labelled": {
+      "agent3": 300,
+      "agent1": 300,
+      "agent2": 300
+    },
+    "fields": {
+      "people_management": {
+        "n_fully_labelled": 299,
+        "fleiss_n_raters": 3,
+        "fleiss_kappa": 0.8754,
+        "pairwise_cohen": {
+          "agent3-agent1": 0.8742,
+          "agent3-agent2": 0.8945,
+          "agent1-agent2": 0.8596
+        },
+        "pairwise_n": {
+          "agent3-agent1": 299,
+          "agent3-agent2": 300,
+          "agent1-agent2": 299
+        },
+        "gold_n": 297,
+        "gold_dist": {
+          "ic": 218,
+          "manages_people": 60,
+          "unknown": 19
+        },
+        "gold_by_available_voters": {
+          "3": 296,
+          "2": 1
+        }
+      },
+      "on_call": {
+        "n_fully_labelled": 300,
+        "fleiss_n_raters": 3,
+        "fleiss_kappa": 0.9555,
+        "pairwise_cohen": {
+          "agent3-agent1": 1.0,
+          "agent3-agent2": 0.9346,
+          "agent1-agent2": 0.9346
+        },
+        "pairwise_n": {
+          "agent3-agent1": 300,
+          "agent3-agent2": 300,
+          "agent1-agent2": 300
+        },
+        "gold_n": 300,
+        "gold_dist": {
+          "unknown": 285,
+          "yes": 12,
+          "no": 3
+        },
+        "gold_by_available_voters": {
+          "3": 300
+        }
+      },
+      "travel_required": {
+        "n_fully_labelled": 300,
+        "fleiss_n_raters": 3,
+        "fleiss_kappa": 0.8819,
+        "pairwise_cohen": {
+          "agent3-agent1": 0.8791,
+          "agent3-agent2": 0.9057,
+          "agent1-agent2": 0.8609
+        },
+        "pairwise_n": {
+          "agent3-agent1": 300,
+          "agent3-agent2": 300,
+          "agent1-agent2": 300
+        },
+        "gold_n": 300,
+        "gold_dist": {
+          "yes": 96,
+          "unknown": 200,
+          "no": 4
+        },
+        "gold_by_available_voters": {
+          "3": 300
+        }
+      },
+      "relocation_required": {
+        "n_fully_labelled": 300,
+        "fleiss_n_raters": 3,
+        "fleiss_kappa": 0.9236,
+        "pairwise_cohen": {
+          "agent3-agent1": 0.9395,
+          "agent3-agent2": 0.8855,
+          "agent1-agent2": 0.9457
+        },
+        "pairwise_n": {
+          "agent3-agent1": 300,
+          "agent3-agent2": 300,
+          "agent1-agent2": 300
+        },
+        "gold_n": 300,
+        "gold_dist": {
+          "unknown": 291,
+          "yes": 9
+        },
+        "gold_by_available_voters": {
+          "3": 300
+        }
+      },
+      "customer_facing": {
+        "n_fully_labelled": 300,
+        "fleiss_n_raters": 3,
+        "fleiss_kappa": 0.86,
+        "pairwise_cohen": {
+          "agent3-agent1": 0.8344,
+          "agent3-agent2": 0.8934,
+          "agent1-agent2": 0.8537
+        },
+        "pairwise_n": {
+          "agent3-agent1": 300,
+          "agent3-agent2": 300,
+          "agent1-agent2": 300
+        },
+        "gold_n": 300,
+        "gold_dist": {
+          "yes": 186,
+          "unknown": 114
+        },
+        "gold_by_available_voters": {
+          "3": 300
+        }
+      }
+    },
+    "input_files": {
+      "agent3_00.jsonl": {
+        "lines": 151,
+        "unusable_lines": 0,
+        "invalid_fields": {},
+        "sha256": "66c11dc03b9317de54fdc460923dca67b33ae66e008c71dc52575a91159eba3e"
+      },
+      "agent3_01.jsonl": {
+        "lines": 149,
+        "unusable_lines": 0,
+        "invalid_fields": {},
+        "sha256": "30e7c013a2890e8db73b67adc6e28e30f91df748df774079650537c4e3071192"
+      },
+      "agent1_00.jsonl": {
+        "lines": 151,
+        "unusable_lines": 0,
+        "invalid_fields": {
+          "people_management": 1
+        },
+        "sha256": "425088b060018c14d3cd45362cb4e4974a8b89c3f77e115e3ef1d493cea6a346"
+      },
+      "agent1_01.jsonl": {
+        "lines": 149,
+        "unusable_lines": 0,
+        "invalid_fields": {},
+        "sha256": "446f681891ba03c308ae281bdf336d03fde4d78a06d9a8171b5f5f1b158555e7"
+      },
+      "agent2_00.jsonl": {
+        "lines": 151,
+        "unusable_lines": 0,
+        "invalid_fields": {},
+        "sha256": "895247179f39dd2e4cb77984b6fa085336ef56160cc000d283562c623a59dbe1"
+      },
+      "agent2_01.jsonl": {
+        "lines": 149,
+        "unusable_lines": 0,
+        "invalid_fields": {},
+        "sha256": "f12cc4b149fa330f098fa838f6a530750f1a473621e5f24681739aeba57af907"
+      }
+    }
+  },
+  "n_val": 150,
+  "n_test": 150,
+  "n_test_eval": 45,
+  "test_subset_seed": 20261201,
+  "cached_only": false,
+  "n_test_with_baseline": 44,
+  "n_paired_complete": 41,
+  "llm_errors": [
+    "Groq rejected request (HTTP 400)"
+  ],
+  "thresholds": {
+    "work_mode": {
+      "t1": 0.88,
+      "t2_pos": 0.999,
+      "t2_unk": 1.01
+    },
+    "people_management": {
+      "t1": 0.92,
+      "t2_pos": 1.01,
+      "t2_unk": 1.01
+    },
+    "on_call": {
+      "t1": 0.6,
+      "t2_pos": 1.01,
+      "t2_unk": 0.5
+    },
+    "travel_required": {
+      "t1": 0.8,
+      "t2_pos": 0.999,
+      "t2_unk": 0.9
+    },
+    "relocation_required": {
+      "t1": 0.8,
+      "t2_pos": 1.01,
+      "t2_unk": 0.5
+    },
+    "customer_facing": {
+      "t1": 0.85,
+      "t2_pos": 0.99,
+      "t2_unk": 0.75
+    },
+    "seniority": {
+      "t1": 1.01,
+      "t2_pos": 1.01,
+      "t2_unk": 1.01
+    },
+    "salary_range": {
+      "t1": 1.01,
+      "t2_pos": 0.8,
+      "t2_unk": 1.01
+    }
+  },
+  "threshold_report": {
+    "work_mode": {
+      "t1": {
+        "threshold": 0.88,
+        "n": 6,
+        "precision": 1.0,
+        "met": true
+      },
+      "t2_pos": {
+        "threshold": 0.999,
+        "n": 7,
+        "precision": 1.0,
+        "met": true
+      },
+      "t2_unk": {
+        "threshold": 1.01,
+        "n": 0,
+        "precision": null,
+        "met": false,
+        "best_possible": {
+          "precision": 0.0,
+          "at": 0.75,
+          "n": 1
+        }
+      }
+    },
+    "people_management": {
+      "t1": {
+        "threshold": 0.92,
+        "n": 1,
+        "precision": 1.0,
+        "met": true
+      },
+      "t2_pos": {
+        "threshold": 1.01,
+        "n": 0,
+        "precision": null,
+        "met": false,
+        "best_possible": {
+          "precision": 0.5,
+          "at": 0.98,
+          "n": 2
+        }
+      },
+      "t2_unk": {
+        "threshold": 1.01,
+        "n": 0,
+        "precision": null,
+        "met": false,
+        "best_possible": {
+          "precision": 0.0,
+          "at": 0.7,
+          "n": 2
+        }
+      }
+    },
+    "on_call": {
+      "t1": {
+        "threshold": 0.6,
+        "n": 6,
+        "precision": 1.0,
+        "met": true
+      },
+      "t2_pos": {
+        "threshold": 1.01,
+        "n": 0,
+        "precision": null,
+        "met": false,
+        "best_possible": null
+      },
+      "t2_unk": {
+        "threshold": 0.5,
+        "n": 141,
+        "precision": 1.0,
+        "met": true
+      }
+    },
+    "travel_required": {
+      "t1": {
+        "threshold": 0.8,
+        "n": 21,
+        "precision": 0.952,
+        "met": true
+      },
+      "t2_pos": {
+        "threshold": 0.999,
+        "n": 2,
+        "precision": 1.0,
+        "met": true
+      },
+      "t2_unk": {
+        "threshold": 0.9,
+        "n": 6,
+        "precision": 1.0,
+        "met": true
+      }
+    },
+    "relocation_required": {
+      "t1": {
+        "threshold": 0.8,
+        "n": 2,
+        "precision": 1.0,
+        "met": true
+      },
+      "t2_pos": {
+        "threshold": 1.01,
+        "n": 0,
+        "precision": null,
+        "met": false,
+        "best_possible": {
+          "precision": 0.0,
+          "at": 0.999,
+          "n": 1
+        }
+      },
+      "t2_unk": {
+        "threshold": 0.5,
+        "n": 31,
+        "precision": 1.0,
+        "met": true
+      }
+    },
+    "customer_facing": {
+      "t1": {
+        "threshold": 0.85,
+        "n": 22,
+        "precision": 0.955,
+        "met": true
+      },
+      "t2_pos": {
+        "threshold": 0.99,
+        "n": 3,
+        "precision": 1.0,
+        "met": true
+      },
+      "t2_unk": {
+        "threshold": 0.75,
+        "n": 3,
+        "precision": 1.0,
+        "met": true
+      }
+    },
+    "seniority": {
+      "t1": {
+        "threshold": 1.01,
+        "n": 0,
+        "precision": null,
+        "met": false,
+        "best_possible": {
+          "precision": 0.8,
+          "at": 0.88,
+          "n": 10
+        }
+      },
+      "t2_pos": {
+        "threshold": 1.01,
+        "n": 0,
+        "precision": null,
+        "met": false,
+        "best_possible": {
+          "precision": 0.727,
+          "at": 0.999,
+          "n": 11
+        }
+      },
+      "t2_unk": {
+        "threshold": 1.01,
+        "n": 0,
+        "precision": null,
+        "met": false,
+        "best_possible": null
+      }
+    },
+    "salary_range": {
+      "t1": {
+        "threshold": 1.01,
+        "n": 0,
+        "precision": null,
+        "met": false,
+        "best_possible": {
+          "precision": 0.559,
+          "at": 0.6,
+          "n": 34
+        }
+      },
+      "t2_pos": {
+        "threshold": 0.8,
+        "n": 6,
+        "precision": 1.0,
+        "met": true
+      },
+      "t2_unk": {
+        "threshold": 1.01,
+        "n": 0,
+        "precision": null,
+        "met": false,
+        "best_possible": {
+          "precision": 0.0,
+          "at": 0.5,
+          "n": 37
+        }
+      }
+    }
+  },
+  "cascade_test": {
+    "work_mode": {
+      "n": 45,
+      "correct": 20,
+      "accuracy": 0.4444444444444444,
+      "metric_label": "platform proxy match rate",
+      "acc_ci95": [
+        0.30938708549039107,
+        0.5882411658363468
+      ],
+      "macro_f1": 0.442090395480226,
+      "f1_ci95_bootstrap": [
+        0.19047619047619047,
+        0.5499659068770699
+      ],
+      "known_n": 22,
+      "known_precision": 0.9090909090909091,
+      "known_precision_ci95": [
+        0.7218461934161421,
+        0.9747051037171622
+      ],
+      "unknown_rate": 0.5111111111111111,
+      "unresolved_n": 0,
+      "dealbreaker": true,
+      "low_confidence": false
+    },
+    "people_management": {
+      "n": 45,
+      "correct": 20,
+      "accuracy": 0.4444444444444444,
+      "metric_label": "agreement with 3-model consensus labels",
+      "acc_ci95": [
+        0.30938708549039107,
+        0.5882411658363468
+      ],
+      "macro_f1": 0.4432699083861875,
+      "f1_ci95_bootstrap": [
+        0.3456106351149191,
+        0.5207244578065576
+      ],
+      "known_n": 21,
+      "known_precision": 0.9523809523809523,
+      "known_precision_ci95": [
+        0.7733018341376452,
+        0.9915442305280766
+      ],
+      "unknown_rate": 0.5333333333333333,
+      "unresolved_n": 3,
+      "dealbreaker": true,
+      "low_confidence": false
+    },
+    "on_call": {
+      "n": 45,
+      "correct": 45,
+      "accuracy": 1.0,
+      "metric_label": "agreement with 3-model consensus labels",
+      "acc_ci95": [
+        0.9213457380593594,
+        1
+      ],
+      "macro_f1": 1.0,
+      "f1_ci95_bootstrap": [
+        1.0,
+        1.0
+      ],
+      "known_n": 5,
+      "known_precision": 1.0,
+      "known_precision_ci95": [
+        0.5655085052479191,
+        1
+      ],
+      "unknown_rate": 0.8888888888888888,
+      "unresolved_n": 0,
+      "dealbreaker": true,
+      "low_confidence": true,
+      "positive_class": {
+        "label": "yes",
+        "tp": 4,
+        "pred_n": 4,
+        "gold_n": 4,
+        "precision": 1.0,
+        "precision_ci95": [
+          0.5100999795960008,
+          1
+        ],
+        "recall": 1.0,
+        "recall_ci95": [
+          0.5100999795960008,
+          1
+        ]
+      }
+    },
+    "travel_required": {
+      "n": 45,
+      "correct": 33,
+      "accuracy": 0.7333333333333333,
+      "metric_label": "agreement with 3-model consensus labels",
+      "acc_ci95": [
+        0.5896088330282471,
+        0.8403525113994538
+      ],
+      "macro_f1": 0.5131578947368421,
+      "f1_ci95_bootstrap": [
+        0.43030303030303035,
+        0.8649108798135494
+      ],
+      "known_n": 17,
+      "known_precision": 0.8823529411764706,
+      "known_precision_ci95": [
+        0.6566315750229009,
+        0.967120919987079
+      ],
+      "unknown_rate": 0.6222222222222222,
+      "unresolved_n": 3,
+      "dealbreaker": true,
+      "low_confidence": false,
+      "positive_class": {
+        "label": "yes",
+        "tp": 15,
+        "pred_n": 17,
+        "gold_n": 21,
+        "precision": 0.8823529411764706,
+        "precision_ci95": [
+          0.6566315750229009,
+          0.967120919987079
+        ],
+        "recall": 0.7142857142857143,
+        "recall_ci95": [
+          0.500432261771624,
+          0.8618632425437179
+        ]
+      }
+    },
+    "relocation_required": {
+      "n": 45,
+      "correct": 39,
+      "accuracy": 0.8666666666666667,
+      "metric_label": "agreement with 3-model consensus labels",
+      "acc_ci95": [
+        0.738224177587027,
+        0.9374293636565033
+      ],
+      "macro_f1": 0.5311653116531165,
+      "f1_ci95_bootstrap": [
+        0.2962962962962963,
+        0.9853676470588234
+      ],
+      "known_n": 3,
+      "known_precision": 0.3333333333333333,
+      "known_precision_ci95": [
+        0.0614903152761605,
+        0.7923450448735121
+      ],
+      "unknown_rate": 0.9333333333333333,
+      "unresolved_n": 3,
+      "dealbreaker": true,
+      "low_confidence": true,
+      "positive_class": {
+        "label": "yes",
+        "tp": 1,
+        "pred_n": 1,
+        "gold_n": 2,
+        "precision": 1.0,
+        "precision_ci95": [
+          0.20654329147389294,
+          1
+        ],
+        "recall": 0.5,
+        "recall_ci95": [
+          0.09452865480086614,
+          0.9054713451991339
+        ]
+      }
+    },
+    "customer_facing": {
+      "n": 45,
+      "correct": 35,
+      "accuracy": 0.7777777777777778,
+      "metric_label": "agreement with 3-model consensus labels",
+      "acc_ci95": [
+        0.637304262026367,
+        0.8745544813399436
+      ],
+      "macro_f1": 0.7801136363636363,
+      "f1_ci95_bootstrap": [
+        0.6555426863181313,
+        0.8880663753869298
+      ],
+      "known_n": 24,
+      "known_precision": 1.0,
+      "known_precision_ci95": [
+        0.8620194241710247,
+        1
+      ],
+      "unknown_rate": 0.4666666666666667,
+      "unresolved_n": 3,
+      "dealbreaker": false,
+      "low_confidence": false,
+      "positive_class": {
+        "label": "yes",
+        "tp": 24,
+        "pred_n": 24,
+        "gold_n": 31,
+        "precision": 1.0,
+        "precision_ci95": [
+          0.8620194241710247,
+          1
+        ],
+        "recall": 0.7741935483870968,
+        "recall_ci95": [
+          0.6018723994130262,
+          0.8860500840550121
+        ]
+      }
+    },
+    "seniority": {
+      "n": 33,
+      "correct": 8,
+      "accuracy": 0.24242424242424243,
+      "metric_label": "platform proxy match rate",
+      "acc_ci95": [
+        0.12831561346647294,
+        0.4102494868549029
+      ],
+      "macro_f1": 0.2310144927536232,
+      "f1_ci95_bootstrap": [
+        0.07838461538461539,
+        0.3640284501360352
+      ],
+      "known_n": 17,
+      "known_precision": 0.47058823529411764,
+      "known_precision_ci95": [
+        0.26164801196088106,
+        0.6903710268845051
+      ],
+      "unknown_rate": 0.48484848484848486,
+      "unresolved_n": 3,
+      "dealbreaker": false,
+      "low_confidence": false
+    },
+    "salary_range": {
+      "n": 12,
+      "correct": 4,
+      "accuracy": 0.3333333333333333,
+      "metric_label": "platform proxy match rate",
+      "acc_ci95": [
+        0.13811783989736134,
+        0.609382412602386
+      ],
+      "macro_f1": 0.3076923076923077,
+      "f1_ci95_bootstrap": [
+        0.1111111111111111,
+        0.5
+      ],
+      "known_n": 4,
+      "known_precision": 1.0,
+      "known_precision_ci95": [
+        0.5100999795960008,
+        1
+      ],
+      "unknown_rate": 0.6666666666666667,
+      "unresolved_n": 0,
+      "dealbreaker": false,
+      "low_confidence": false
+    }
+  },
+  "cascade_test_common": {
+    "work_mode": {
+      "n": 41,
+      "correct": 17,
+      "accuracy": 0.4146341463414634,
+      "metric_label": "platform proxy match rate",
+      "acc_ci95": [
+        0.2775633082533015,
+        0.5663316464316339
+      ],
+      "macro_f1": 0.42948717948717946,
+      "f1_ci95_bootstrap": [
+        0.17857142857142858,
+        0.5366071428571428
+      ],
+      "known_n": 19,
+      "known_precision": 0.8947368421052632,
+      "known_precision_ci95": [
+        0.686054495051583,
+        0.9706420586049034
+      ],
+      "unknown_rate": 0.5365853658536586,
+      "unresolved_n": 0,
+      "dealbreaker": true,
+      "low_confidence": false
+    },
+    "people_management": {
+      "n": 41,
+      "correct": 19,
+      "accuracy": 0.4634146341463415,
+      "metric_label": "agreement with 3-model consensus labels",
+      "acc_ci95": [
+        0.32055999118185885,
+        0.6125378465402564
+      ],
+      "macro_f1": 0.4595635430038511,
+      "f1_ci95_bootstrap": [
+        0.3524341850561363,
+        0.5367856166256494
+      ],
+      "known_n": 20,
+      "known_precision": 0.95,
+      "known_precision_ci95": [
+        0.7638641064874331,
+        0.9911187805671268
+      ],
+      "unknown_rate": 0.5121951219512195,
+      "unresolved_n": 0,
+      "dealbreaker": true,
+      "low_confidence": false
+    },
+    "on_call": {
+      "n": 41,
+      "correct": 41,
+      "accuracy": 1.0,
+      "metric_label": "agreement with 3-model consensus labels",
+      "acc_ci95": [
+        0.9143295511310926,
+        1
+      ],
+      "macro_f1": 1.0,
+      "f1_ci95_bootstrap": [
+        1.0,
+        1.0
+      ],
+      "known_n": 5,
+      "known_precision": 1.0,
+      "known_precision_ci95": [
+        0.5655085052479191,
+        1
+      ],
+      "unknown_rate": 0.8780487804878049,
+      "unresolved_n": 0,
+      "dealbreaker": true,
+      "low_confidence": true,
+      "positive_class": {
+        "label": "yes",
+        "tp": 4,
+        "pred_n": 4,
+        "gold_n": 4,
+        "precision": 1.0,
+        "precision_ci95": [
+          0.5100999795960008,
+          1
+        ],
+        "recall": 1.0,
+        "recall_ci95": [
+          0.5100999795960008,
+          1
+        ]
+      }
+    },
+    "travel_required": {
+      "n": 41,
+      "correct": 32,
+      "accuracy": 0.7804878048780488,
+      "metric_label": "agreement with 3-model consensus labels",
+      "acc_ci95": [
+        0.6329469790176472,
+        0.8799695984461366
+      ],
+      "macro_f1": 0.5267237862097103,
+      "f1_ci95_bootstrap": [
+        0.44285024154589375,
+        0.8995098039215685
+      ],
+      "known_n": 17,
+      "known_precision": 0.8823529411764706,
+      "known_precision_ci95": [
+        0.6566315750229009,
+        0.967120919987079
+      ],
+      "unknown_rate": 0.5853658536585367,
+      "unresolved_n": 0,
+      "dealbreaker": true,
+      "low_confidence": false,
+      "positive_class": {
+        "label": "yes",
+        "tp": 15,
+        "pred_n": 17,
+        "gold_n": 21,
+        "precision": 0.8823529411764706,
+        "precision_ci95": [
+          0.6566315750229009,
+          0.967120919987079
+        ],
+        "recall": 0.7142857142857143,
+        "recall_ci95": [
+          0.500432261771624,
+          0.8618632425437179
+        ]
+      }
+    },
+    "relocation_required": {
+      "n": 41,
+      "correct": 38,
+      "accuracy": 0.926829268292683,
+      "metric_label": "agreement with 3-model consensus labels",
+      "acc_ci95": [
+        0.8057225998278872,
+        0.9748026267474359
+      ],
+      "macro_f1": 0.5425685425685426,
+      "f1_ci95_bootstrap": [
+        0.3116883116883117,
+        1.0
+      ],
+      "known_n": 3,
+      "known_precision": 0.3333333333333333,
+      "known_precision_ci95": [
+        0.0614903152761605,
+        0.7923450448735121
+      ],
+      "unknown_rate": 0.926829268292683,
+      "unresolved_n": 0,
+      "dealbreaker": true,
+      "low_confidence": true,
+      "positive_class": {
+        "label": "yes",
+        "tp": 1,
+        "pred_n": 1,
+        "gold_n": 2,
+        "precision": 1.0,
+        "precision_ci95": [
+          0.20654329147389294,
+          1
+        ],
+        "recall": 0.5,
+        "recall_ci95": [
+          0.09452865480086614,
+          0.9054713451991339
+        ]
+      }
+    },
+    "customer_facing": {
+      "n": 41,
+      "correct": 35,
+      "accuracy": 0.8536585365853658,
+      "metric_label": "agreement with 3-model consensus labels",
+      "acc_ci95": [
+        0.7155624473141073,
+        0.9311584547054459
+      ],
+      "macro_f1": 0.8373015873015872,
+      "f1_ci95_bootstrap": [
+        0.7054597701149425,
+        0.94875
+      ],
+      "known_n": 24,
+      "known_precision": 1.0,
+      "known_precision_ci95": [
+        0.8620194241710247,
+        1
+      ],
+      "unknown_rate": 0.41463414634146345,
+      "unresolved_n": 0,
+      "dealbreaker": false,
+      "low_confidence": false,
+      "positive_class": {
+        "label": "yes",
+        "tp": 24,
+        "pred_n": 24,
+        "gold_n": 30,
+        "precision": 1.0,
+        "precision_ci95": [
+          0.8620194241710247,
+          1
+        ],
+        "recall": 0.8,
+        "recall_ci95": [
+          0.6269395261897256,
+          0.9049502189759876
+        ]
+      }
+    },
+    "seniority": {
+      "n": 29,
+      "correct": 8,
+      "accuracy": 0.27586206896551724,
+      "metric_label": "platform proxy match rate",
+      "acc_ci95": [
+        0.1469858133850274,
+        0.4571747634443597
+      ],
+      "macro_f1": 0.27575757575757576,
+      "f1_ci95_bootstrap": [
+        0.08947619047619047,
+        0.3925657894736842
+      ],
+      "known_n": 16,
+      "known_precision": 0.5,
+      "known_precision_ci95": [
+        0.2799923761135083,
+        0.7200076238864916
+      ],
+      "unknown_rate": 0.4482758620689655,
+      "unresolved_n": 0,
+      "dealbreaker": false,
+      "low_confidence": false
+    },
+    "salary_range": {
+      "n": 12,
+      "correct": 4,
+      "accuracy": 0.3333333333333333,
+      "metric_label": "platform proxy match rate",
+      "acc_ci95": [
+        0.13811783989736134,
+        0.609382412602386
+      ],
+      "macro_f1": 0.3076923076923077,
+      "f1_ci95_bootstrap": [
+        0.1111111111111111,
+        0.5
+      ],
+      "known_n": 4,
+      "known_precision": 1.0,
+      "known_precision_ci95": [
+        0.5100999795960008,
+        1
+      ],
+      "unknown_rate": 0.6666666666666667,
+      "unresolved_n": 0,
+      "dealbreaker": false,
+      "low_confidence": false
+    }
+  },
+  "baseline_test": {
+    "work_mode": {
+      "n": 41,
+      "correct": 20,
+      "accuracy": 0.4878048780487805,
+      "metric_label": "platform proxy match rate",
+      "acc_ci95": [
+        0.3425418723993569,
+        0.6351574068413481
+      ],
+      "macro_f1": 0.4047619047619048,
+      "f1_ci95_bootstrap": [
+        0.1954022988505747,
+        0.5376756066411238
+      ],
+      "known_n": 22,
+      "known_precision": 0.9090909090909091,
+      "known_precision_ci95": [
+        0.7218461934161421,
+        0.9747051037171622
+      ],
+      "unknown_rate": 0.46341463414634143,
+      "unresolved_n": 0,
+      "dealbreaker": true,
+      "low_confidence": false
+    },
+    "people_management": {
+      "n": 41,
+      "correct": 15,
+      "accuracy": 0.36585365853658536,
+      "metric_label": "agreement with 3-model consensus labels",
+      "acc_ci95": [
+        0.23589630416936816,
+        0.5187957674783876
+      ],
+      "macro_f1": 0.39826839826839827,
+      "f1_ci95_bootstrap": [
+        0.314449221949222,
+        0.4792126354326423
+      ],
+      "known_n": 17,
+      "known_precision": 0.8823529411764706,
+      "known_precision_ci95": [
+        0.6566315750229009,
+        0.967120919987079
+      ],
+      "unknown_rate": 0.5853658536585367,
+      "unresolved_n": 0,
+      "dealbreaker": true,
+      "low_confidence": false
+    },
+    "on_call": {
+      "n": 41,
+      "correct": 40,
+      "accuracy": 0.975609756097561,
+      "metric_label": "agreement with 3-model consensus labels",
+      "acc_ci95": [
+        0.8740465298832192,
+        0.9956815797292835
+      ],
+      "macro_f1": 0.6621004566210046,
+      "f1_ci95_bootstrap": [
+        0.6519467878001298,
+        1.0
+      ],
+      "known_n": 4,
+      "known_precision": 1.0,
+      "known_precision_ci95": [
+        0.5100999795960008,
+        1
+      ],
+      "unknown_rate": 0.9024390243902439,
+      "unresolved_n": 0,
+      "dealbreaker": true,
+      "low_confidence": true,
+      "positive_class": {
+        "label": "yes",
+        "tp": 4,
+        "pred_n": 4,
+        "gold_n": 4,
+        "precision": 1.0,
+        "precision_ci95": [
+          0.5100999795960008,
+          1
+        ],
+        "recall": 1.0,
+        "recall_ci95": [
+          0.5100999795960008,
+          1
+        ]
+      }
+    },
+    "travel_required": {
+      "n": 41,
+      "correct": 30,
+      "accuracy": 0.7317073170731707,
+      "metric_label": "agreement with 3-model consensus labels",
+      "acc_ci95": [
+        0.5806617472399707,
+        0.8430519471866331
+      ],
+      "macro_f1": 0.4936760505915953,
+      "f1_ci95_bootstrap": [
+        0.40563973063973063,
+        0.8511579123276104
+      ],
+      "known_n": 17,
+      "known_precision": 0.8235294117647058,
+      "known_precision_ci95": [
+        0.5897007098262422,
+        0.9380898628745101
+      ],
+      "unknown_rate": 0.5853658536585367,
+      "unresolved_n": 0,
+      "dealbreaker": true,
+      "low_confidence": false,
+      "positive_class": {
+        "label": "yes",
+        "tp": 14,
+        "pred_n": 17,
+        "gold_n": 21,
+        "precision": 0.8235294117647058,
+        "precision_ci95": [
+          0.5897007098262422,
+          0.9380898628745101
+        ],
+        "recall": 0.6666666666666666,
+        "recall_ci95": [
+          0.45373075657210293,
+          0.8280546356731631
+        ]
+      }
+    },
+    "relocation_required": {
+      "n": 41,
+      "correct": 41,
+      "accuracy": 1.0,
+      "metric_label": "agreement with 3-model consensus labels",
+      "acc_ci95": [
+        0.9143295511310926,
+        1
+      ],
+      "macro_f1": 1.0,
+      "f1_ci95_bootstrap": [
+        1.0,
+        1.0
+      ],
+      "known_n": 2,
+      "known_precision": 1.0,
+      "known_precision_ci95": [
+        0.34237195288961925,
+        1
+      ],
+      "unknown_rate": 0.9512195121951219,
+      "unresolved_n": 0,
+      "dealbreaker": true,
+      "low_confidence": true,
+      "positive_class": {
+        "label": "yes",
+        "tp": 2,
+        "pred_n": 2,
+        "gold_n": 2,
+        "precision": 1.0,
+        "precision_ci95": [
+          0.34237195288961925,
+          1
+        ],
+        "recall": 1.0,
+        "recall_ci95": [
+          0.34237195288961925,
+          1
+        ]
+      }
+    },
+    "customer_facing": {
+      "n": 41,
+      "correct": 36,
+      "accuracy": 0.8780487804878049,
+      "metric_label": "agreement with 3-model consensus labels",
+      "acc_ci95": [
+        0.7445549235115514,
+        0.9467674200265919
+      ],
+      "macro_f1": 0.856140350877193,
+      "f1_ci95_bootstrap": [
+        0.6895828460038986,
+        0.9689348375468916
+      ],
+      "known_n": 27,
+      "known_precision": 0.9629629629629629,
+      "known_precision_ci95": [
+        0.8171614606584348,
+        0.9934320234669025
+      ],
+      "unknown_rate": 0.3414634146341463,
+      "unresolved_n": 0,
+      "dealbreaker": false,
+      "low_confidence": false,
+      "positive_class": {
+        "label": "yes",
+        "tp": 26,
+        "pred_n": 27,
+        "gold_n": 30,
+        "precision": 0.9629629629629629,
+        "precision_ci95": [
+          0.8171614606584348,
+          0.9934320234669025
+        ],
+        "recall": 0.8666666666666667,
+        "recall_ci95": [
+          0.7031831605558306,
+          0.9469043057578189
+        ]
+      }
+    },
+    "seniority": {
+      "n": 29,
+      "correct": 9,
+      "accuracy": 0.3103448275862069,
+      "metric_label": "platform proxy match rate",
+      "acc_ci95": [
+        0.17275424489768068,
+        0.49230470472718546
+      ],
+      "macro_f1": 0.2833333333333333,
+      "f1_ci95_bootstrap": [
+        0.09243315508021391,
+        0.40091772575250834
+      ],
+      "known_n": 20,
+      "known_precision": 0.45,
+      "known_precision_ci95": [
+        0.25819502085709295,
+        0.6579179916924003
+      ],
+      "unknown_rate": 0.31034482758620685,
+      "unresolved_n": 0,
+      "dealbreaker": false,
+      "low_confidence": false
+    },
+    "salary_range": {
+      "n": 12,
+      "correct": 4,
+      "accuracy": 0.3333333333333333,
+      "metric_label": "platform proxy match rate",
+      "acc_ci95": [
+        0.13811783989736134,
+        0.609382412602386
+      ],
+      "macro_f1": 0.3076923076923077,
+      "f1_ci95_bootstrap": [
+        0.1111111111111111,
+        0.4444444444444444
+      ],
+      "known_n": 4,
+      "known_precision": 1.0,
+      "known_precision_ci95": [
+        0.5100999795960008,
+        1
+      ],
+      "unknown_rate": 0.6666666666666667,
+      "unresolved_n": 0,
+      "dealbreaker": false,
+      "low_confidence": false
+    }
+  },
+  "baseline_available_test": {
+    "work_mode": {
+      "n": 44,
+      "correct": 23,
+      "accuracy": 0.5227272727272727,
+      "metric_label": "platform proxy match rate",
+      "acc_ci95": [
+        0.379352201361717,
+        0.6624524205572824
+      ],
+      "macro_f1": 0.4162826420890937,
+      "f1_ci95_bootstrap": [
+        0.20833333333333334,
+        0.5628771551724138
+      ],
+      "known_n": 25,
+      "known_precision": 0.92,
+      "known_precision_ci95": [
+        0.7503348787704218,
+        0.977780066308908
+      ],
+      "unknown_rate": 0.43181818181818177,
+      "unresolved_n": 0,
+      "dealbreaker": true,
+      "low_confidence": false
+    },
+    "people_management": {
+      "n": 44,
+      "correct": 17,
+      "accuracy": 0.38636363636363635,
+      "metric_label": "agreement with 3-model consensus labels",
+      "acc_ci95": [
+        0.25720998886701985,
+        0.5337669015379832
+      ],
+      "macro_f1": 0.41081871345029236,
+      "f1_ci95_bootstrap": [
+        0.31738636363636363,
+        0.48450577200577205
+      ],
+      "known_n": 19,
+      "known_precision": 0.8947368421052632,
+      "known_precision_ci95": [
+        0.686054495051583,
+        0.9706420586049034
+      ],
+      "unknown_rate": 0.5681818181818181,
+      "unresolved_n": 0,
+      "dealbreaker": true,
+      "low_confidence": false
+    },
+    "on_call": {
+      "n": 44,
+      "correct": 43,
+      "accuracy": 0.9772727272727273,
+      "metric_label": "agreement with 3-model consensus labels",
+      "acc_ci95": [
+        0.8819202086846235,
+        0.9959768516143629
+      ],
+      "macro_f1": 0.6624472573839663,
+      "f1_ci95_bootstrap": [
+        0.6462554112554112,
+        1.0
+      ],
+      "known_n": 4,
+      "known_precision": 1.0,
+      "known_precision_ci95": [
+        0.5100999795960008,
+        1
+      ],
+      "unknown_rate": 0.9090909090909091,
+      "unresolved_n": 0,
+      "dealbreaker": true,
+      "low_confidence": true,
+      "positive_class": {
+        "label": "yes",
+        "tp": 4,
+        "pred_n": 4,
+        "gold_n": 4,
+        "precision": 1.0,
+        "precision_ci95": [
+          0.5100999795960008,
+          1
+        ],
+        "recall": 1.0,
+        "recall_ci95": [
+          0.5100999795960008,
+          1
+        ]
+      }
+    },
+    "travel_required": {
+      "n": 44,
+      "correct": 33,
+      "accuracy": 0.75,
+      "metric_label": "agreement with 3-model consensus labels",
+      "acc_ci95": [
+        0.6055915019158504,
+        0.8542593391931426
+      ],
+      "macro_f1": 0.5041174364482636,
+      "f1_ci95_bootstrap": [
+        0.42310079966329966,
+        0.8545321253501399
+      ],
+      "known_n": 17,
+      "known_precision": 0.8235294117647058,
+      "known_precision_ci95": [
+        0.5897007098262422,
+        0.9380898628745101
+      ],
+      "unknown_rate": 0.6136363636363636,
+      "unresolved_n": 0,
+      "dealbreaker": true,
+      "low_confidence": false,
+      "positive_class": {
+        "label": "yes",
+        "tp": 14,
+        "pred_n": 17,
+        "gold_n": 21,
+        "precision": 0.8235294117647058,
+        "precision_ci95": [
+          0.5897007098262422,
+          0.9380898628745101
+        ],
+        "recall": 0.6666666666666666,
+        "recall_ci95": [
+          0.45373075657210293,
+          0.8280546356731631
+        ]
+      }
+    },
+    "relocation_required": {
+      "n": 44,
+      "correct": 44,
+      "accuracy": 1.0,
+      "metric_label": "agreement with 3-model consensus labels",
+      "acc_ci95": [
+        0.9197016822179859,
+        0.9999999999999999
+      ],
+      "macro_f1": 1.0,
+      "f1_ci95_bootstrap": [
+        1.0,
+        1.0
+      ],
+      "known_n": 2,
+      "known_precision": 1.0,
+      "known_precision_ci95": [
+        0.34237195288961925,
+        1
+      ],
+      "unknown_rate": 0.9545454545454546,
+      "unresolved_n": 0,
+      "dealbreaker": true,
+      "low_confidence": true,
+      "positive_class": {
+        "label": "yes",
+        "tp": 2,
+        "pred_n": 2,
+        "gold_n": 2,
+        "precision": 1.0,
+        "precision_ci95": [
+          0.34237195288961925,
+          1
+        ],
+        "recall": 1.0,
+        "recall_ci95": [
+          0.34237195288961925,
+          1
+        ]
+      }
+    },
+    "customer_facing": {
+      "n": 44,
+      "correct": 39,
+      "accuracy": 0.8863636363636364,
+      "metric_label": "agreement with 3-model consensus labels",
+      "acc_ci95": [
+        0.7602056485186641,
+        0.950472924104325
+      ],
+      "macro_f1": 0.8754951895868703,
+      "f1_ci95_bootstrap": [
+        0.7625377073906485,
+        0.9720634920634921
+      ],
+      "known_n": 27,
+      "known_precision": 0.9629629629629629,
+      "known_precision_ci95": [
+        0.8171614606584348,
+        0.9934320234669025
+      ],
+      "unknown_rate": 0.38636363636363635,
+      "unresolved_n": 0,
+      "dealbreaker": false,
+      "low_confidence": false,
+      "positive_class": {
+        "label": "yes",
+        "tp": 26,
+        "pred_n": 27,
+        "gold_n": 30,
+        "precision": 0.9629629629629629,
+        "precision_ci95": [
+          0.8171614606584348,
+          0.9934320234669025
+        ],
+        "recall": 0.8666666666666667,
+        "recall_ci95": [
+          0.7031831605558306,
+          0.9469043057578189
+        ]
+      }
+    },
+    "seniority": {
+      "n": 32,
+      "correct": 10,
+      "accuracy": 0.3125,
+      "metric_label": "platform proxy match rate",
+      "acc_ci95": [
+        0.17952352116618736,
+        0.4856699969803239
+      ],
+      "macro_f1": 0.28498168498168497,
+      "f1_ci95_bootstrap": [
+        0.1107088122605364,
+        0.3960860009555662
+      ],
+      "known_n": 21,
+      "known_precision": 0.47619047619047616,
+      "known_precision_ci95": [
+        0.28343712296762946,
+        0.6763078209973324
+      ],
+      "unknown_rate": 0.34375,
+      "unresolved_n": 0,
+      "dealbreaker": false,
+      "low_confidence": false
+    },
+    "salary_range": {
+      "n": 12,
+      "correct": 4,
+      "accuracy": 0.3333333333333333,
+      "metric_label": "platform proxy match rate",
+      "acc_ci95": [
+        0.13811783989736134,
+        0.609382412602386
+      ],
+      "macro_f1": 0.3076923076923077,
+      "f1_ci95_bootstrap": [
+        0.1111111111111111,
+        0.4444444444444444
+      ],
+      "known_n": 4,
+      "known_precision": 1.0,
+      "known_precision_ci95": [
+        0.5100999795960008,
+        1
+      ],
+      "unknown_rate": 0.6666666666666667,
+      "unresolved_n": 0,
+      "dealbreaker": false,
+      "low_confidence": false
+    }
+  },
+  "cheap_only_full_test": {
+    "work_mode": {
+      "n": 150,
+      "correct": 11,
+      "accuracy": 0.07333333333333333,
+      "metric_label": "platform proxy match rate",
+      "acc_ci95": [
+        0.04143838680502927,
+        0.12653698526598406
+      ],
+      "macro_f1": 0.15565729234793985,
+      "f1_ci95_bootstrap": [
+        0.05185185185185185,
+        0.27515397822235066
+      ],
+      "known_n": 11,
+      "known_precision": 1.0,
+      "known_precision_ci95": [
+        0.7411599827511859,
+        1
+      ],
+      "unknown_rate": 0.9266666666666666,
+      "unresolved_n": 139,
+      "dealbreaker": true,
+      "low_confidence": false
+    },
+    "people_management": {
+      "n": 149,
+      "correct": 0,
+      "accuracy": 0.0,
+      "metric_label": "agreement with 3-model consensus labels",
+      "acc_ci95": [
+        0,
+        0.025134518351024853
+      ],
+      "macro_f1": 0.0,
+      "f1_ci95_bootstrap": [
+        0.0,
+        0.0
+      ],
+      "known_n": 0,
+      "known_precision": null,
+      "known_precision_ci95": null,
+      "unknown_rate": 1.0,
+      "unresolved_n": 149,
+      "dealbreaker": true,
+      "low_confidence": false
+    },
+    "on_call": {
+      "n": 150,
+      "correct": 148,
+      "accuracy": 0.9866666666666667,
+      "metric_label": "agreement with 3-model consensus labels",
+      "acc_ci95": [
+        0.9526921436197238,
+        0.9963359476117768
+      ],
+      "macro_f1": 0.9719949081651209,
+      "f1_ci95_bootstrap": [
+        0.8885786128519693,
+        1.0
+      ],
+      "known_n": 8,
+      "known_precision": 1.0,
+      "known_precision_ci95": [
+        0.6755843804891231,
+        1
+      ],
+      "unknown_rate": 0.9466666666666667,
+      "unresolved_n": 1,
+      "dealbreaker": true,
+      "low_confidence": true,
+      "positive_class": {
+        "label": "yes",
+        "tp": 6,
+        "pred_n": 6,
+        "gold_n": 7,
+        "precision": 1.0,
+        "precision_ci95": [
+          0.6096569663469354,
+          0.9999999999999999
+        ],
+        "recall": 0.8571428571428571,
+        "recall_ci95": [
+          0.48686549668097007,
+          0.9743210440510253
+        ]
+      }
+    },
+    "travel_required": {
+      "n": 150,
+      "correct": 34,
+      "accuracy": 0.22666666666666666,
+      "metric_label": "agreement with 3-model consensus labels",
+      "acc_ci95": [
+        0.1669808346497373,
+        0.3000033880832556
+      ],
+      "macro_f1": 0.47522404150663694,
+      "f1_ci95_bootstrap": [
+        0.22078323560357857,
+        0.6174462246592933
+      ],
+      "known_n": 29,
+      "known_precision": 0.9655172413793104,
+      "known_precision_ci95": [
+        0.8282410893529976,
+        0.9938869433859677
+      ],
+      "unknown_rate": 0.8066666666666666,
+      "unresolved_n": 115,
+      "dealbreaker": true,
+      "low_confidence": false,
+      "positive_class": {
+        "label": "yes",
+        "tp": 27,
+        "pred_n": 28,
+        "gold_n": 57,
+        "precision": 0.9642857142857143,
+        "precision_ci95": [
+          0.8228742388150135,
+          0.9936676435024582
+        ],
+        "recall": 0.47368421052631576,
+        "recall_ci95": [
+          0.3498695765634663,
+          0.6008220554777685
+        ]
+      }
+    },
+    "relocation_required": {
+      "n": 150,
+      "correct": 21,
+      "accuracy": 0.14,
+      "metric_label": "agreement with 3-model consensus labels",
+      "acc_ci95": [
+        0.09342578874476014,
+        0.20455343144015736
+      ],
+      "macro_f1": 0.12574850299401197,
+      "f1_ci95_bootstrap": [
+        0.08176100628930817,
+        0.1803085126642544
+      ],
+      "known_n": 0,
+      "known_precision": null,
+      "known_precision_ci95": null,
+      "unknown_rate": 1.0,
+      "unresolved_n": 129,
+      "dealbreaker": true,
+      "low_confidence": true,
+      "positive_class": {
+        "label": "yes",
+        "tp": 0,
+        "pred_n": 0,
+        "gold_n": 4,
+        "precision": null,
+        "precision_ci95": null,
+        "recall": 0.0,
+        "recall_ci95": [
+          0,
+          0.48990002040399916
+        ]
+      }
+    },
+    "customer_facing": {
+      "n": 150,
+      "correct": 18,
+      "accuracy": 0.12,
+      "metric_label": "agreement with 3-model consensus labels",
+      "acc_ci95": [
+        0.0772684043967938,
+        0.18170966135395242
+      ],
+      "macro_f1": 0.19414575866188769,
+      "f1_ci95_bootstrap": [
+        0.11831002999294284,
+        0.2714672948963351
+      ],
+      "known_n": 16,
+      "known_precision": 0.875,
+      "known_precision_ci95": [
+        0.6397666856325173,
+        0.9650232506629428
+      ],
+      "unknown_rate": 0.8933333333333333,
+      "unresolved_n": 130,
+      "dealbreaker": false,
+      "low_confidence": false,
+      "positive_class": {
+        "label": "yes",
+        "tp": 14,
+        "pred_n": 16,
+        "gold_n": 92,
+        "precision": 0.875,
+        "precision_ci95": [
+          0.6397666856325173,
+          0.9650232506629428
+        ],
+        "recall": 0.15217391304347827,
+        "recall_ci95": [
+          0.092864555668254,
+          0.23936695966537982
+        ]
+      }
+    },
+    "seniority": {
+      "n": 113,
+      "correct": 0,
+      "accuracy": 0.0,
+      "metric_label": "platform proxy match rate",
+      "acc_ci95": [
+        0,
+        0.03287870073672391
+      ],
+      "macro_f1": 0.0,
+      "f1_ci95_bootstrap": [
+        0.0,
+        0.0
+      ],
+      "known_n": 0,
+      "known_precision": null,
+      "known_precision_ci95": null,
+      "unknown_rate": 1.0,
+      "unresolved_n": 113,
+      "dealbreaker": false,
+      "low_confidence": false
+    },
+    "salary_range": {
+      "n": 48,
+      "correct": 5,
+      "accuracy": 0.10416666666666667,
+      "metric_label": "platform proxy match rate",
+      "acc_ci95": [
+        0.045321050901178245,
+        0.2216768812614093
+      ],
+      "macro_f1": 0.09722222222222222,
+      "f1_ci95_bootstrap": [
+        0.03225806451612903,
+        0.16082204433497538
+      ],
+      "known_n": 6,
+      "known_precision": 0.8333333333333334,
+      "known_precision_ci95": [
+        0.43649056343635395,
+        0.9699474141282697
+      ],
+      "unknown_rate": 0.875,
+      "unresolved_n": 42,
+      "dealbreaker": false,
+      "low_confidence": false
+    }
+  },
+  "cascade_by_stratum": {
+    "random": {
+      "work_mode": {
+        "n": 20,
+        "correct": 12,
+        "accuracy": 0.6,
+        "metric_label": "platform proxy match rate",
+        "acc_ci95": [
+          0.3865779423152061,
+          0.7811960325858074
+        ],
+        "macro_f1": 0.5641025641025641,
+        "f1_ci95_bootstrap": [
+          0.3548387096774194,
+          0.6222222222222222
+        ],
+        "known_n": 12,
+        "known_precision": 1.0,
+        "known_precision_ci95": [
+          0.7574992425007574,
+          1
+        ],
+        "unknown_rate": 0.4,
+        "unresolved_n": 0,
+        "dealbreaker": true,
+        "low_confidence": false
+      },
+      "people_management": {
+        "n": 20,
+        "correct": 6,
+        "accuracy": 0.3,
+        "metric_label": "agreement with 3-model consensus labels",
+        "acc_ci95": [
+          0.14547527396899385,
+          0.5189767762289793
+        ],
+        "macro_f1": 0.39365079365079364,
+        "f1_ci95_bootstrap": [
+          0.09090909090909091,
+          0.5128205128205128
+        ],
+        "known_n": 7,
+        "known_precision": 0.8571428571428571,
+        "known_precision_ci95": [
+          0.48686549668097007,
+          0.9743210440510253
+        ],
+        "unknown_rate": 0.65,
+        "unresolved_n": 0,
+        "dealbreaker": true,
+        "low_confidence": false
+      },
+      "on_call": {
+        "n": 20,
+        "correct": 20,
+        "accuracy": 1.0,
+        "metric_label": "agreement with 3-model consensus labels",
+        "acc_ci95": [
+          0.8388698745050667,
+          1
+        ],
+        "macro_f1": 1.0,
+        "f1_ci95_bootstrap": [
+          1.0,
+          1.0
+        ],
+        "known_n": 2,
+        "known_precision": 1.0,
+        "known_precision_ci95": [
+          0.34237195288961925,
+          1
+        ],
+        "unknown_rate": 0.9,
+        "unresolved_n": 0,
+        "dealbreaker": true,
+        "low_confidence": true,
+        "positive_class": {
+          "label": "yes",
+          "tp": 1,
+          "pred_n": 1,
+          "gold_n": 1,
+          "precision": 1.0,
+          "precision_ci95": [
+            0.20654329147389294,
+            1
+          ],
+          "recall": 1.0,
+          "recall_ci95": [
+            0.20654329147389294,
+            1
+          ]
+        }
+      },
+      "travel_required": {
+        "n": 20,
+        "correct": 16,
+        "accuracy": 0.8,
+        "metric_label": "agreement with 3-model consensus labels",
+        "acc_ci95": [
+          0.5839782779742401,
+          0.9193436467288
+        ],
+        "macro_f1": 0.5472370766488414,
+        "f1_ci95_bootstrap": [
+          0.4159259259259259,
+          0.9466666666666667
+        ],
+        "known_n": 8,
+        "known_precision": 0.875,
+        "known_precision_ci95": [
+          0.5291051942301386,
+          0.9775830911367038
+        ],
+        "unknown_rate": 0.6,
+        "unresolved_n": 0,
+        "dealbreaker": true,
+        "low_confidence": false,
+        "positive_class": {
+          "label": "yes",
+          "tp": 7,
+          "pred_n": 8,
+          "gold_n": 9,
+          "precision": 0.875,
+          "precision_ci95": [
+            0.5291051942301386,
+            0.9775830911367038
+          ],
+          "recall": 0.7777777777777778,
+          "recall_ci95": [
+            0.4525833436728054,
+            0.9367762376877727
+          ]
+        }
+      },
+      "relocation_required": {
+        "n": 20,
+        "correct": 19,
+        "accuracy": 0.95,
+        "metric_label": "agreement with 3-model consensus labels",
+        "acc_ci95": [
+          0.7638641064874331,
+          0.9911187805671268
+        ],
+        "macro_f1": 0.6576576576576577,
+        "f1_ci95_bootstrap": [
+          0.4594594594594595,
+          1.0
+        ],
+        "known_n": 2,
+        "known_precision": 0.5,
+        "known_precision_ci95": [
+          0.09452865480086614,
+          0.9054713451991339
+        ],
+        "unknown_rate": 0.9,
+        "unresolved_n": 0,
+        "dealbreaker": true,
+        "low_confidence": true,
+        "positive_class": {
+          "label": "yes",
+          "tp": 1,
+          "pred_n": 1,
+          "gold_n": 1,
+          "precision": 1.0,
+          "precision_ci95": [
+            0.20654329147389294,
+            1
+          ],
+          "recall": 1.0,
+          "recall_ci95": [
+            0.20654329147389294,
+            1
+          ]
+        }
+      },
+      "customer_facing": {
+        "n": 20,
+        "correct": 18,
+        "accuracy": 0.9,
+        "metric_label": "agreement with 3-model consensus labels",
+        "acc_ci95": [
+          0.6989617935882066,
+          0.9721341060158468
+        ],
+        "macro_f1": 0.8901098901098901,
+        "f1_ci95_bootstrap": [
+          0.6875,
+          1.0
+        ],
+        "known_n": 12,
+        "known_precision": 1.0,
+        "known_precision_ci95": [
+          0.7574992425007574,
+          1
+        ],
+        "unknown_rate": 0.4,
+        "unresolved_n": 0,
+        "dealbreaker": false,
+        "low_confidence": false,
+        "positive_class": {
+          "label": "yes",
+          "tp": 12,
+          "pred_n": 12,
+          "gold_n": 14,
+          "precision": 1.0,
+          "precision_ci95": [
+            0.7574992425007574,
+            1
+          ],
+          "recall": 0.8571428571428571,
+          "recall_ci95": [
+            0.600580922361363,
+            0.9599069262620787
+          ]
+        }
+      },
+      "seniority": {
+        "n": 12,
+        "correct": 0,
+        "accuracy": 0.0,
+        "metric_label": "platform proxy match rate",
+        "acc_ci95": [
+          0,
+          0.2425007574992425
+        ],
+        "macro_f1": 0.0,
+        "f1_ci95_bootstrap": [
+          0.0,
+          0.0
+        ],
+        "known_n": 5,
+        "known_precision": 0.0,
+        "known_precision_ci95": [
+          0,
+          0.43449149475208104
+        ],
+        "unknown_rate": 0.5833333333333333,
+        "unresolved_n": 0,
+        "dealbreaker": false,
+        "low_confidence": false
+      },
+      "salary_range": {
+        "n": 9,
+        "correct": 2,
+        "accuracy": 0.2222222222222222,
+        "metric_label": "platform proxy match rate",
+        "acc_ci95": [
+          0.06322376231222723,
+          0.5474166563271946
+        ],
+        "macro_f1": 0.2,
+        "f1_ci95_bootstrap": [
+          0.0,
+          0.3333333333333333
+        ],
+        "known_n": 2,
+        "known_precision": 1.0,
+        "known_precision_ci95": [
+          0.34237195288961925,
+          1
+        ],
+        "unknown_rate": 0.7777777777777778,
+        "unresolved_n": 0,
+        "dealbreaker": false,
+        "low_confidence": false
+      }
+    },
+    "keyword": {
+      "work_mode": {
+        "n": 21,
+        "correct": 5,
+        "accuracy": 0.23809523809523808,
+        "metric_label": "platform proxy match rate",
+        "acc_ci95": [
+          0.10627856389112261,
+          0.45091581972345923
+        ],
+        "macro_f1": 0.12820512820512822,
+        "f1_ci95_bootstrap": [
+          0.03750000000000002,
+          0.25
+        ],
+        "known_n": 7,
+        "known_precision": 0.7142857142857143,
+        "known_precision_ci95": [
+          0.35892909014821267,
+          0.9177828342909844
+        ],
+        "unknown_rate": 0.6666666666666667,
+        "unresolved_n": 0,
+        "dealbreaker": true,
+        "low_confidence": false
+      },
+      "people_management": {
+        "n": 21,
+        "correct": 13,
+        "accuracy": 0.6190476190476191,
+        "metric_label": "agreement with 3-model consensus labels",
+        "acc_ci95": [
+          0.40878295815501514,
+          0.7924923220201749
+        ],
+        "macro_f1": 0.519047619047619,
+        "f1_ci95_bootstrap": [
+          0.3805751633986928,
+          0.6009973987365292
+        ],
+        "known_n": 13,
+        "known_precision": 1.0,
+        "known_precision_ci95": [
+          0.7718981569447083,
+          1
+        ],
+        "unknown_rate": 0.38095238095238093,
+        "unresolved_n": 0,
+        "dealbreaker": true,
+        "low_confidence": false
+      },
+      "on_call": {
+        "n": 21,
+        "correct": 21,
+        "accuracy": 1.0,
+        "metric_label": "agreement with 3-model consensus labels",
+        "acc_ci95": [
+          0.8453561767357979,
+          0.9999999999999999
+        ],
+        "macro_f1": 1.0,
+        "f1_ci95_bootstrap": [
+          1.0,
+          1.0
+        ],
+        "known_n": 3,
+        "known_precision": 1.0,
+        "known_precision_ci95": [
+          0.43849391955098227,
+          1
+        ],
+        "unknown_rate": 0.8571428571428572,
+        "unresolved_n": 0,
+        "dealbreaker": true,
+        "low_confidence": true,
+        "positive_class": {
+          "label": "yes",
+          "tp": 3,
+          "pred_n": 3,
+          "gold_n": 3,
+          "precision": 1.0,
+          "precision_ci95": [
+            0.43849391955098227,
+            1
+          ],
+          "recall": 1.0,
+          "recall_ci95": [
+            0.43849391955098227,
+            1
+          ]
+        }
+      },
+      "travel_required": {
+        "n": 21,
+        "correct": 16,
+        "accuracy": 0.7619047619047619,
+        "metric_label": "agreement with 3-model consensus labels",
+        "acc_ci95": [
+          0.5490841802765406,
+          0.8937214361088773
+        ],
+        "macro_f1": 0.7619047619047619,
+        "f1_ci95_bootstrap": [
+          0.5437647058823529,
+          0.9494291938997821
+        ],
+        "known_n": 9,
+        "known_precision": 0.8888888888888888,
+        "known_precision_ci95": [
+          0.5649937852319399,
+          0.9801096286728695
+        ],
+        "unknown_rate": 0.5714285714285714,
+        "unresolved_n": 0,
+        "dealbreaker": true,
+        "low_confidence": false,
+        "positive_class": {
+          "label": "yes",
+          "tp": 8,
+          "pred_n": 9,
+          "gold_n": 12,
+          "precision": 0.8888888888888888,
+          "precision_ci95": [
+            0.5649937852319399,
+            0.9801096286728695
+          ],
+          "recall": 0.6666666666666666,
+          "recall_ci95": [
+            0.3906175873976139,
+            0.8618821601026385
+          ]
+        }
+      },
+      "relocation_required": {
+        "n": 21,
+        "correct": 19,
+        "accuracy": 0.9047619047619048,
+        "metric_label": "agreement with 3-model consensus labels",
+        "acc_ci95": [
+          0.7108541613925933,
+          0.9734817912030528
+        ],
+        "macro_f1": 0.31666666666666665,
+        "f1_ci95_bootstrap": [
+          0.2882882882882883,
+          1.0
+        ],
+        "known_n": 1,
+        "known_precision": 0.0,
+        "known_precision_ci95": [
+          0,
+          0.7934567085261071
+        ],
+        "unknown_rate": 0.9523809523809523,
+        "unresolved_n": 0,
+        "dealbreaker": true,
+        "low_confidence": true,
+        "positive_class": {
+          "label": "yes",
+          "tp": 0,
+          "pred_n": 0,
+          "gold_n": 1,
+          "precision": null,
+          "precision_ci95": null,
+          "recall": 0.0,
+          "recall_ci95": [
+            0,
+            0.7934567085261071
+          ]
+        }
+      },
+      "customer_facing": {
+        "n": 21,
+        "correct": 17,
+        "accuracy": 0.8095238095238095,
+        "metric_label": "agreement with 3-model consensus labels",
+        "acc_ci95": [
+          0.599990134607267,
+          0.9233255938482269
+        ],
+        "macro_f1": 0.7857142857142857,
+        "f1_ci95_bootstrap": [
+          0.5349632352941176,
+          0.9481481481481482
+        ],
+        "known_n": 12,
+        "known_precision": 1.0,
+        "known_precision_ci95": [
+          0.7574992425007574,
+          1
+        ],
+        "unknown_rate": 0.4285714285714286,
+        "unresolved_n": 0,
+        "dealbreaker": false,
+        "low_confidence": false,
+        "positive_class": {
+          "label": "yes",
+          "tp": 12,
+          "pred_n": 12,
+          "gold_n": 16,
+          "precision": 1.0,
+          "precision_ci95": [
+            0.7574992425007574,
+            1
+          ],
+          "recall": 0.75,
+          "recall_ci95": [
+            0.5050123107060135,
+            0.8981809801576265
+          ]
+        }
+      },
+      "seniority": {
+        "n": 17,
+        "correct": 8,
+        "accuracy": 0.47058823529411764,
+        "metric_label": "platform proxy match rate",
+        "acc_ci95": [
+          0.26164801196088106,
+          0.6903710268845051
+        ],
+        "macro_f1": 0.3466666666666667,
+        "f1_ci95_bootstrap": [
+          0.125,
+          0.5166666666666667
+        ],
+        "known_n": 11,
+        "known_precision": 0.7272727272727273,
+        "known_precision_ci95": [
+          0.4343497069897537,
+          0.9025411942607853
+        ],
+        "unknown_rate": 0.3529411764705882,
+        "unresolved_n": 0,
+        "dealbreaker": false,
+        "low_confidence": false
+      },
+      "salary_range": {
+        "n": 3,
+        "correct": 2,
+        "accuracy": 0.6666666666666666,
+        "metric_label": "platform proxy match rate",
+        "acc_ci95": [
+          0.2076549551264879,
+          0.9385096847238394
+        ],
+        "macro_f1": 0.5,
+        "f1_ci95_bootstrap": [
+          0.0,
+          1.0
+        ],
+        "known_n": 2,
+        "known_precision": 1.0,
+        "known_precision_ci95": [
+          0.34237195288961925,
+          1
+        ],
+        "unknown_rate": 0.33333333333333337,
+        "unresolved_n": 0,
+        "dealbreaker": false,
+        "low_confidence": false
+      }
+    }
+  },
+  "cascade_full_test_by_stratum": {
+    "random": {
+      "work_mode": {
+        "n": 24,
+        "correct": 15,
+        "accuracy": 0.625,
+        "metric_label": "platform proxy match rate",
+        "acc_ci95": [
+          0.42709619037907065,
+          0.7884086656636855
+        ],
+        "macro_f1": 0.5757575757575758,
+        "f1_ci95_bootstrap": [
+          0.45256410256410257,
+          0.6244925213675213
+        ],
+        "known_n": 15,
+        "known_precision": 1.0,
+        "known_precision_ci95": [
+          0.7961107336956521,
+          1
+        ],
+        "unknown_rate": 0.375,
+        "unresolved_n": 0,
+        "dealbreaker": true,
+        "low_confidence": false
+      },
+      "people_management": {
+        "n": 24,
+        "correct": 7,
+        "accuracy": 0.2916666666666667,
+        "metric_label": "agreement with 3-model consensus labels",
+        "acc_ci95": [
+          0.14914460334164278,
+          0.49168063658709704
+        ],
+        "macro_f1": 0.36594202898550726,
+        "f1_ci95_bootstrap": [
+          0.12921245421245423,
+          0.4844729344729344
+        ],
+        "known_n": 8,
+        "known_precision": 0.875,
+        "known_precision_ci95": [
+          0.5291051942301386,
+          0.9775830911367038
+        ],
+        "unknown_rate": 0.6666666666666667,
+        "unresolved_n": 3,
+        "dealbreaker": true,
+        "low_confidence": false
+      },
+      "on_call": {
+        "n": 24,
+        "correct": 24,
+        "accuracy": 1.0,
+        "metric_label": "agreement with 3-model consensus labels",
+        "acc_ci95": [
+          0.8620194241710247,
+          1
+        ],
+        "macro_f1": 1.0,
+        "f1_ci95_bootstrap": [
+          1.0,
+          1.0
+        ],
+        "known_n": 2,
+        "known_precision": 1.0,
+        "known_precision_ci95": [
+          0.34237195288961925,
+          1
+        ],
+        "unknown_rate": 0.9166666666666666,
+        "unresolved_n": 0,
+        "dealbreaker": true,
+        "low_confidence": true,
+        "positive_class": {
+          "label": "yes",
+          "tp": 1,
+          "pred_n": 1,
+          "gold_n": 1,
+          "precision": 1.0,
+          "precision_ci95": [
+            0.20654329147389294,
+            1
+          ],
+          "recall": 1.0,
+          "recall_ci95": [
+            0.20654329147389294,
+            1
+          ]
+        }
+      },
+      "travel_required": {
+        "n": 24,
+        "correct": 17,
+        "accuracy": 0.7083333333333334,
+        "metric_label": "agreement with 3-model consensus labels",
+        "acc_ci95": [
+          0.508319363412903,
+          0.8508553966583573
+        ],
+        "macro_f1": 0.5214233841684822,
+        "f1_ci95_bootstrap": [
+          0.41048448677759025,
+          0.9188640973630832
+        ],
+        "known_n": 8,
+        "known_precision": 0.875,
+        "known_precision_ci95": [
+          0.5291051942301386,
+          0.9775830911367038
+        ],
+        "unknown_rate": 0.6666666666666667,
+        "unresolved_n": 3,
+        "dealbreaker": true,
+        "low_confidence": false,
+        "positive_class": {
+          "label": "yes",
+          "tp": 7,
+          "pred_n": 8,
+          "gold_n": 9,
+          "precision": 0.875,
+          "precision_ci95": [
+            0.5291051942301386,
+            0.9775830911367038
+          ],
+          "recall": 0.7777777777777778,
+          "recall_ci95": [
+            0.4525833436728054,
+            0.9367762376877727
+          ]
+        }
+      },
+      "relocation_required": {
+        "n": 24,
+        "correct": 20,
+        "accuracy": 0.8333333333333334,
+        "metric_label": "agreement with 3-model consensus labels",
+        "acc_ci95": [
+          0.6414652961213058,
+          0.9332143199927109
+        ],
+        "macro_f1": 0.6349206349206349,
+        "f1_ci95_bootstrap": [
+          0.4146341463414634,
+          0.9888888888888889
+        ],
+        "known_n": 2,
+        "known_precision": 0.5,
+        "known_precision_ci95": [
+          0.09452865480086614,
+          0.9054713451991339
+        ],
+        "unknown_rate": 0.9166666666666666,
+        "unresolved_n": 3,
+        "dealbreaker": true,
+        "low_confidence": true,
+        "positive_class": {
+          "label": "yes",
+          "tp": 1,
+          "pred_n": 1,
+          "gold_n": 1,
+          "precision": 1.0,
+          "precision_ci95": [
+            0.20654329147389294,
+            1
+          ],
+          "recall": 1.0,
+          "recall_ci95": [
+            0.20654329147389294,
+            1
+          ]
+        }
+      },
+      "customer_facing": {
+        "n": 24,
+        "correct": 18,
+        "accuracy": 0.75,
+        "metric_label": "agreement with 3-model consensus labels",
+        "acc_ci95": [
+          0.5510017468789357,
+          0.8800079652065766
+        ],
+        "macro_f1": 0.7777777777777777,
+        "f1_ci95_bootstrap": [
+          0.5776964659381539,
+          0.9198308691756272
+        ],
+        "known_n": 12,
+        "known_precision": 1.0,
+        "known_precision_ci95": [
+          0.7574992425007574,
+          1
+        ],
+        "unknown_rate": 0.5,
+        "unresolved_n": 3,
+        "dealbreaker": false,
+        "low_confidence": false,
+        "positive_class": {
+          "label": "yes",
+          "tp": 12,
+          "pred_n": 12,
+          "gold_n": 15,
+          "precision": 1.0,
+          "precision_ci95": [
+            0.7574992425007574,
+            1
+          ],
+          "recall": 0.8,
+          "recall_ci95": [
+            0.5481406466534955,
+            0.9295257935638959
+          ]
+        }
+      },
+      "seniority": {
+        "n": 16,
+        "correct": 0,
+        "accuracy": 0.0,
+        "metric_label": "platform proxy match rate",
+        "acc_ci95": [
+          0,
+          0.19361341827271994
+        ],
+        "macro_f1": 0.0,
+        "f1_ci95_bootstrap": [
+          0.0,
+          0.0
+        ],
+        "known_n": 6,
+        "known_precision": 0.0,
+        "known_precision_ci95": [
+          0,
+          0.3903430336530645
+        ],
+        "unknown_rate": 0.625,
+        "unresolved_n": 3,
+        "dealbreaker": false,
+        "low_confidence": false
+      },
+      "salary_range": {
+        "n": 9,
+        "correct": 2,
+        "accuracy": 0.2222222222222222,
+        "metric_label": "platform proxy match rate",
+        "acc_ci95": [
+          0.06322376231222723,
+          0.5474166563271946
+        ],
+        "macro_f1": 0.2,
+        "f1_ci95_bootstrap": [
+          0.0,
+          0.3333333333333333
+        ],
+        "known_n": 2,
+        "known_precision": 1.0,
+        "known_precision_ci95": [
+          0.34237195288961925,
+          1
+        ],
+        "unknown_rate": 0.7777777777777778,
+        "unresolved_n": 0,
+        "dealbreaker": false,
+        "low_confidence": false
+      }
+    },
+    "keyword": {
+      "work_mode": {
+        "n": 21,
+        "correct": 5,
+        "accuracy": 0.23809523809523808,
+        "metric_label": "platform proxy match rate",
+        "acc_ci95": [
+          0.10627856389112261,
+          0.45091581972345923
+        ],
+        "macro_f1": 0.12820512820512822,
+        "f1_ci95_bootstrap": [
+          0.03750000000000002,
+          0.25
+        ],
+        "known_n": 7,
+        "known_precision": 0.7142857142857143,
+        "known_precision_ci95": [
+          0.35892909014821267,
+          0.9177828342909844
+        ],
+        "unknown_rate": 0.6666666666666667,
+        "unresolved_n": 0,
+        "dealbreaker": true,
+        "low_confidence": false
+      },
+      "people_management": {
+        "n": 21,
+        "correct": 13,
+        "accuracy": 0.6190476190476191,
+        "metric_label": "agreement with 3-model consensus labels",
+        "acc_ci95": [
+          0.40878295815501514,
+          0.7924923220201749
+        ],
+        "macro_f1": 0.519047619047619,
+        "f1_ci95_bootstrap": [
+          0.3805751633986928,
+          0.6009973987365292
+        ],
+        "known_n": 13,
+        "known_precision": 1.0,
+        "known_precision_ci95": [
+          0.7718981569447083,
+          1
+        ],
+        "unknown_rate": 0.38095238095238093,
+        "unresolved_n": 0,
+        "dealbreaker": true,
+        "low_confidence": false
+      },
+      "on_call": {
+        "n": 21,
+        "correct": 21,
+        "accuracy": 1.0,
+        "metric_label": "agreement with 3-model consensus labels",
+        "acc_ci95": [
+          0.8453561767357979,
+          0.9999999999999999
+        ],
+        "macro_f1": 1.0,
+        "f1_ci95_bootstrap": [
+          1.0,
+          1.0
+        ],
+        "known_n": 3,
+        "known_precision": 1.0,
+        "known_precision_ci95": [
+          0.43849391955098227,
+          1
+        ],
+        "unknown_rate": 0.8571428571428572,
+        "unresolved_n": 0,
+        "dealbreaker": true,
+        "low_confidence": true,
+        "positive_class": {
+          "label": "yes",
+          "tp": 3,
+          "pred_n": 3,
+          "gold_n": 3,
+          "precision": 1.0,
+          "precision_ci95": [
+            0.43849391955098227,
+            1
+          ],
+          "recall": 1.0,
+          "recall_ci95": [
+            0.43849391955098227,
+            1
+          ]
+        }
+      },
+      "travel_required": {
+        "n": 21,
+        "correct": 16,
+        "accuracy": 0.7619047619047619,
+        "metric_label": "agreement with 3-model consensus labels",
+        "acc_ci95": [
+          0.5490841802765406,
+          0.8937214361088773
+        ],
+        "macro_f1": 0.7619047619047619,
+        "f1_ci95_bootstrap": [
+          0.5437647058823529,
+          0.9494291938997821
+        ],
+        "known_n": 9,
+        "known_precision": 0.8888888888888888,
+        "known_precision_ci95": [
+          0.5649937852319399,
+          0.9801096286728695
+        ],
+        "unknown_rate": 0.5714285714285714,
+        "unresolved_n": 0,
+        "dealbreaker": true,
+        "low_confidence": false,
+        "positive_class": {
+          "label": "yes",
+          "tp": 8,
+          "pred_n": 9,
+          "gold_n": 12,
+          "precision": 0.8888888888888888,
+          "precision_ci95": [
+            0.5649937852319399,
+            0.9801096286728695
+          ],
+          "recall": 0.6666666666666666,
+          "recall_ci95": [
+            0.3906175873976139,
+            0.8618821601026385
+          ]
+        }
+      },
+      "relocation_required": {
+        "n": 21,
+        "correct": 19,
+        "accuracy": 0.9047619047619048,
+        "metric_label": "agreement with 3-model consensus labels",
+        "acc_ci95": [
+          0.7108541613925933,
+          0.9734817912030528
+        ],
+        "macro_f1": 0.31666666666666665,
+        "f1_ci95_bootstrap": [
+          0.2882882882882883,
+          1.0
+        ],
+        "known_n": 1,
+        "known_precision": 0.0,
+        "known_precision_ci95": [
+          0,
+          0.7934567085261071
+        ],
+        "unknown_rate": 0.9523809523809523,
+        "unresolved_n": 0,
+        "dealbreaker": true,
+        "low_confidence": true,
+        "positive_class": {
+          "label": "yes",
+          "tp": 0,
+          "pred_n": 0,
+          "gold_n": 1,
+          "precision": null,
+          "precision_ci95": null,
+          "recall": 0.0,
+          "recall_ci95": [
+            0,
+            0.7934567085261071
+          ]
+        }
+      },
+      "customer_facing": {
+        "n": 21,
+        "correct": 17,
+        "accuracy": 0.8095238095238095,
+        "metric_label": "agreement with 3-model consensus labels",
+        "acc_ci95": [
+          0.599990134607267,
+          0.9233255938482269
+        ],
+        "macro_f1": 0.7857142857142857,
+        "f1_ci95_bootstrap": [
+          0.5349632352941176,
+          0.9481481481481482
+        ],
+        "known_n": 12,
+        "known_precision": 1.0,
+        "known_precision_ci95": [
+          0.7574992425007574,
+          1
+        ],
+        "unknown_rate": 0.4285714285714286,
+        "unresolved_n": 0,
+        "dealbreaker": false,
+        "low_confidence": false,
+        "positive_class": {
+          "label": "yes",
+          "tp": 12,
+          "pred_n": 12,
+          "gold_n": 16,
+          "precision": 1.0,
+          "precision_ci95": [
+            0.7574992425007574,
+            1
+          ],
+          "recall": 0.75,
+          "recall_ci95": [
+            0.5050123107060135,
+            0.8981809801576265
+          ]
+        }
+      },
+      "seniority": {
+        "n": 17,
+        "correct": 8,
+        "accuracy": 0.47058823529411764,
+        "metric_label": "platform proxy match rate",
+        "acc_ci95": [
+          0.26164801196088106,
+          0.6903710268845051
+        ],
+        "macro_f1": 0.3466666666666667,
+        "f1_ci95_bootstrap": [
+          0.125,
+          0.5166666666666667
+        ],
+        "known_n": 11,
+        "known_precision": 0.7272727272727273,
+        "known_precision_ci95": [
+          0.4343497069897537,
+          0.9025411942607853
+        ],
+        "unknown_rate": 0.3529411764705882,
+        "unresolved_n": 0,
+        "dealbreaker": false,
+        "low_confidence": false
+      },
+      "salary_range": {
+        "n": 3,
+        "correct": 2,
+        "accuracy": 0.6666666666666666,
+        "metric_label": "platform proxy match rate",
+        "acc_ci95": [
+          0.2076549551264879,
+          0.9385096847238394
+        ],
+        "macro_f1": 0.5,
+        "f1_ci95_bootstrap": [
+          0.0,
+          1.0
+        ],
+        "known_n": 2,
+        "known_precision": 1.0,
+        "known_precision_ci95": [
+          0.34237195288961925,
+          1
+        ],
+        "unknown_rate": 0.33333333333333337,
+        "unresolved_n": 0,
+        "dealbreaker": false,
+        "low_confidence": false
+      }
+    }
+  },
+  "baseline_by_stratum": {
+    "random": {
+      "work_mode": {
+        "n": 20,
+        "correct": 12,
+        "accuracy": 0.6,
+        "metric_label": "platform proxy match rate",
+        "acc_ci95": [
+          0.3865779423152061,
+          0.7811960325858074
+        ],
+        "macro_f1": 0.5135802469135803,
+        "f1_ci95_bootstrap": [
+          0.2298850574712644,
+          0.625
+        ],
+        "known_n": 12,
+        "known_precision": 1.0,
+        "known_precision_ci95": [
+          0.7574992425007574,
+          1
+        ],
+        "unknown_rate": 0.4,
+        "unresolved_n": 0,
+        "dealbreaker": true,
+        "low_confidence": false
+      },
+      "people_management": {
+        "n": 20,
+        "correct": 5,
+        "accuracy": 0.25,
+        "metric_label": "agreement with 3-model consensus labels",
+        "acc_ci95": [
+          0.11186005278940309,
+          0.4687050099580636
+        ],
+        "macro_f1": 0.3222222222222222,
+        "f1_ci95_bootstrap": [
+          0.06060606060606061,
+          0.4783700852922821
+        ],
+        "known_n": 7,
+        "known_precision": 0.7142857142857143,
+        "known_precision_ci95": [
+          0.35892909014821267,
+          0.9177828342909844
+        ],
+        "unknown_rate": 0.65,
+        "unresolved_n": 0,
+        "dealbreaker": true,
+        "low_confidence": false
+      },
+      "on_call": {
+        "n": 20,
+        "correct": 19,
+        "accuracy": 0.95,
+        "metric_label": "agreement with 3-model consensus labels",
+        "acc_ci95": [
+          0.7638641064874331,
+          0.9911187805671268
+        ],
+        "macro_f1": 0.6576576576576577,
+        "f1_ci95_bootstrap": [
+          0.47368421052631576,
+          1.0
+        ],
+        "known_n": 1,
+        "known_precision": 1.0,
+        "known_precision_ci95": [
+          0.20654329147389294,
+          1
+        ],
+        "unknown_rate": 0.95,
+        "unresolved_n": 0,
+        "dealbreaker": true,
+        "low_confidence": true,
+        "positive_class": {
+          "label": "yes",
+          "tp": 1,
+          "pred_n": 1,
+          "gold_n": 1,
+          "precision": 1.0,
+          "precision_ci95": [
+            0.20654329147389294,
+            1
+          ],
+          "recall": 1.0,
+          "recall_ci95": [
+            0.20654329147389294,
+            1
+          ]
+        }
+      },
+      "travel_required": {
+        "n": 20,
+        "correct": 15,
+        "accuracy": 0.75,
+        "metric_label": "agreement with 3-model consensus labels",
+        "acc_ci95": [
+          0.5312949900419365,
+          0.888139947210597
+        ],
+        "macro_f1": 0.5108695652173912,
+        "f1_ci95_bootstrap": [
+          0.37772222222222224,
+          0.898989898989899
+        ],
+        "known_n": 7,
+        "known_precision": 0.8571428571428571,
+        "known_precision_ci95": [
+          0.48686549668097007,
+          0.9743210440510253
+        ],
+        "unknown_rate": 0.65,
+        "unresolved_n": 0,
+        "dealbreaker": true,
+        "low_confidence": false,
+        "positive_class": {
+          "label": "yes",
+          "tp": 6,
+          "pred_n": 7,
+          "gold_n": 9,
+          "precision": 0.8571428571428571,
+          "precision_ci95": [
+            0.48686549668097007,
+            0.9743210440510253
+          ],
+          "recall": 0.6666666666666666,
+          "recall_ci95": [
+            0.35419734749908977,
+            0.879418401317257
+          ]
+        }
+      },
+      "relocation_required": {
+        "n": 20,
+        "correct": 20,
+        "accuracy": 1.0,
+        "metric_label": "agreement with 3-model consensus labels",
+        "acc_ci95": [
+          0.8388698745050667,
+          1
+        ],
+        "macro_f1": 1.0,
+        "f1_ci95_bootstrap": [
+          1.0,
+          1.0
+        ],
+        "known_n": 1,
+        "known_precision": 1.0,
+        "known_precision_ci95": [
+          0.20654329147389294,
+          1
+        ],
+        "unknown_rate": 0.95,
+        "unresolved_n": 0,
+        "dealbreaker": true,
+        "low_confidence": true,
+        "positive_class": {
+          "label": "yes",
+          "tp": 1,
+          "pred_n": 1,
+          "gold_n": 1,
+          "precision": 1.0,
+          "precision_ci95": [
+            0.20654329147389294,
+            1
+          ],
+          "recall": 1.0,
+          "recall_ci95": [
+            0.20654329147389294,
+            1
+          ]
+        }
+      },
+      "customer_facing": {
+        "n": 20,
+        "correct": 17,
+        "accuracy": 0.85,
+        "metric_label": "agreement with 3-model consensus labels",
+        "acc_ci95": [
+          0.6395767041130426,
+          0.9476322080405041
+        ],
+        "macro_f1": 0.8400000000000001,
+        "f1_ci95_bootstrap": [
+          0.6415770609318996,
+          1.0
+        ],
+        "known_n": 11,
+        "known_precision": 1.0,
+        "known_precision_ci95": [
+          0.7411599827511859,
+          1
+        ],
+        "unknown_rate": 0.44999999999999996,
+        "unresolved_n": 0,
+        "dealbreaker": false,
+        "low_confidence": false,
+        "positive_class": {
+          "label": "yes",
+          "tp": 11,
+          "pred_n": 11,
+          "gold_n": 14,
+          "precision": 1.0,
+          "precision_ci95": [
+            0.7411599827511859,
+            1
+          ],
+          "recall": 0.7857142857142857,
+          "recall_ci95": [
+            0.5241027622679172,
+            0.9242875166308363
+          ]
+        }
+      },
+      "seniority": {
+        "n": 12,
+        "correct": 1,
+        "accuracy": 0.08333333333333333,
+        "metric_label": "platform proxy match rate",
+        "acc_ci95": [
+          0.014864709450773478,
+          0.35388592179859524
+        ],
+        "macro_f1": 0.08333333333333333,
+        "f1_ci95_bootstrap": [
+          0.0,
+          0.2
+        ],
+        "known_n": 8,
+        "known_precision": 0.125,
+        "known_precision_ci95": [
+          0.02241690886329617,
+          0.4708948057698615
+        ],
+        "unknown_rate": 0.33333333333333337,
+        "unresolved_n": 0,
+        "dealbreaker": false,
+        "low_confidence": false
+      },
+      "salary_range": {
+        "n": 9,
+        "correct": 1,
+        "accuracy": 0.1111111111111111,
+        "metric_label": "platform proxy match rate",
+        "acc_ci95": [
+          0.019890371327130535,
+          0.4350062147680601
+        ],
+        "macro_f1": 0.1,
+        "f1_ci95_bootstrap": [
+          0.0,
+          0.2
+        ],
+        "known_n": 1,
+        "known_precision": 1.0,
+        "known_precision_ci95": [
+          0.20654329147389294,
+          1
+        ],
+        "unknown_rate": 0.8888888888888888,
+        "unresolved_n": 0,
+        "dealbreaker": false,
+        "low_confidence": false
+      }
+    },
+    "keyword": {
+      "work_mode": {
+        "n": 21,
+        "correct": 8,
+        "accuracy": 0.38095238095238093,
+        "metric_label": "platform proxy match rate",
+        "acc_ci95": [
+          0.20750767797982506,
+          0.5912170418449848
+        ],
+        "macro_f1": 0.1839080459770115,
+        "f1_ci95_bootstrap": [
+          0.10666666666666667,
+          0.34375
+        ],
+        "known_n": 10,
+        "known_precision": 0.8,
+        "known_precision_ci95": [
+          0.49015684672072335,
+          0.9433190520193067
+        ],
+        "unknown_rate": 0.5238095238095238,
+        "unresolved_n": 0,
+        "dealbreaker": true,
+        "low_confidence": false
+      },
+      "people_management": {
+        "n": 21,
+        "correct": 10,
+        "accuracy": 0.47619047619047616,
+        "metric_label": "agreement with 3-model consensus labels",
+        "acc_ci95": [
+          0.28343712296762946,
+          0.6763078209973324
+        ],
+        "macro_f1": 0.4222222222222222,
+        "f1_ci95_bootstrap": [
+          0.3333333333333333,
+          0.5132323232323232
+        ],
+        "known_n": 10,
+        "known_precision": 1.0,
+        "known_precision_ci95": [
+          0.7224598312333834,
+          1
+        ],
+        "unknown_rate": 0.5238095238095238,
+        "unresolved_n": 0,
+        "dealbreaker": true,
+        "low_confidence": false
+      },
+      "on_call": {
+        "n": 21,
+        "correct": 21,
+        "accuracy": 1.0,
+        "metric_label": "agreement with 3-model consensus labels",
+        "acc_ci95": [
+          0.8453561767357979,
+          0.9999999999999999
+        ],
+        "macro_f1": 1.0,
+        "f1_ci95_bootstrap": [
+          1.0,
+          1.0
+        ],
+        "known_n": 3,
+        "known_precision": 1.0,
+        "known_precision_ci95": [
+          0.43849391955098227,
+          1
+        ],
+        "unknown_rate": 0.8571428571428572,
+        "unresolved_n": 0,
+        "dealbreaker": true,
+        "low_confidence": true,
+        "positive_class": {
+          "label": "yes",
+          "tp": 3,
+          "pred_n": 3,
+          "gold_n": 3,
+          "precision": 1.0,
+          "precision_ci95": [
+            0.43849391955098227,
+            1
+          ],
+          "recall": 1.0,
+          "recall_ci95": [
+            0.43849391955098227,
+            1
+          ]
+        }
+      },
+      "travel_required": {
+        "n": 21,
+        "correct": 15,
+        "accuracy": 0.7142857142857143,
+        "metric_label": "agreement with 3-model consensus labels",
+        "acc_ci95": [
+          0.500432261771624,
+          0.8618632425437179
+        ],
+        "macro_f1": 0.7136363636363636,
+        "f1_ci95_bootstrap": [
+          0.4676630434782609,
+          0.8990384615384616
+        ],
+        "known_n": 10,
+        "known_precision": 0.8,
+        "known_precision_ci95": [
+          0.49015684672072335,
+          0.9433190520193067
+        ],
+        "unknown_rate": 0.5238095238095238,
+        "unresolved_n": 0,
+        "dealbreaker": true,
+        "low_confidence": false,
+        "positive_class": {
+          "label": "yes",
+          "tp": 8,
+          "pred_n": 10,
+          "gold_n": 12,
+          "precision": 0.8,
+          "precision_ci95": [
+            0.49015684672072335,
+            0.9433190520193067
+          ],
+          "recall": 0.6666666666666666,
+          "recall_ci95": [
+            0.3906175873976139,
+            0.8618821601026385
+          ]
+        }
+      },
+      "relocation_required": {
+        "n": 21,
+        "correct": 21,
+        "accuracy": 1.0,
+        "metric_label": "agreement with 3-model consensus labels",
+        "acc_ci95": [
+          0.8453561767357979,
+          0.9999999999999999
+        ],
+        "macro_f1": 1.0,
+        "f1_ci95_bootstrap": [
+          1.0,
+          1.0
+        ],
+        "known_n": 1,
+        "known_precision": 1.0,
+        "known_precision_ci95": [
+          0.20654329147389294,
+          1
+        ],
+        "unknown_rate": 0.9523809523809523,
+        "unresolved_n": 0,
+        "dealbreaker": true,
+        "low_confidence": true,
+        "positive_class": {
+          "label": "yes",
+          "tp": 1,
+          "pred_n": 1,
+          "gold_n": 1,
+          "precision": 1.0,
+          "precision_ci95": [
+            0.20654329147389294,
+            1
+          ],
+          "recall": 1.0,
+          "recall_ci95": [
+            0.20654329147389294,
+            1
+          ]
+        }
+      },
+      "customer_facing": {
+        "n": 21,
+        "correct": 19,
+        "accuracy": 0.9047619047619048,
+        "metric_label": "agreement with 3-model consensus labels",
+        "acc_ci95": [
+          0.7108541613925933,
+          0.9734817912030528
+        ],
+        "macro_f1": 0.86875,
+        "f1_ci95_bootstrap": [
+          0.6279040404040404,
+          1.0
+        ],
+        "known_n": 16,
+        "known_precision": 0.9375,
+        "known_precision_ci95": [
+          0.7167073163197013,
+          0.9888809426916687
+        ],
+        "unknown_rate": 0.23809523809523814,
+        "unresolved_n": 0,
+        "dealbreaker": false,
+        "low_confidence": false,
+        "positive_class": {
+          "label": "yes",
+          "tp": 15,
+          "pred_n": 16,
+          "gold_n": 16,
+          "precision": 0.9375,
+          "precision_ci95": [
+            0.7167073163197013,
+            0.9888809426916687
+          ],
+          "recall": 0.9375,
+          "recall_ci95": [
+            0.7167073163197013,
+            0.9888809426916687
+          ]
+        }
+      },
+      "seniority": {
+        "n": 17,
+        "correct": 8,
+        "accuracy": 0.47058823529411764,
+        "metric_label": "platform proxy match rate",
+        "acc_ci95": [
+          0.26164801196088106,
+          0.6903710268845051
+        ],
+        "macro_f1": 0.3466666666666667,
+        "f1_ci95_bootstrap": [
+          0.11764705882352941,
+          0.5309999999999999
+        ],
+        "known_n": 12,
+        "known_precision": 0.6666666666666666,
+        "known_precision_ci95": [
+          0.3906175873976139,
+          0.8618821601026385
+        ],
+        "unknown_rate": 0.2941176470588235,
+        "unresolved_n": 0,
+        "dealbreaker": false,
+        "low_confidence": false
+      },
+      "salary_range": {
+        "n": 3,
+        "correct": 3,
+        "accuracy": 1.0,
+        "metric_label": "platform proxy match rate",
+        "acc_ci95": [
+          0.43849391955098227,
+          1
+        ],
+        "macro_f1": 1.0,
+        "f1_ci95_bootstrap": [
+          1.0,
+          1.0
+        ],
+        "known_n": 3,
+        "known_precision": 1.0,
+        "known_precision_ci95": [
+          0.43849391955098227,
+          1
+        ],
+        "unknown_rate": 0.0,
+        "unresolved_n": 0,
+        "dealbreaker": false,
+        "low_confidence": false
+      }
+    }
+  },
+  "tier_mix_pct": {
+    "work_mode": {
+      "t0": 0.0,
+      "t1": 4.444444444444445,
+      "t2": 2.2222222222222223,
+      "t3": 93.33333333333333,
+      "none": 0.0
+    },
+    "people_management": {
+      "t0": 0.0,
+      "t1": 0.0,
+      "t2": 0.0,
+      "t3": 93.33333333333333,
+      "none": 6.666666666666667
+    },
+    "on_call": {
+      "t0": 0.0,
+      "t1": 11.11111111111111,
+      "t2": 86.66666666666667,
+      "t3": 2.2222222222222223,
+      "none": 0.0
+    },
+    "travel_required": {
+      "t0": 0.0,
+      "t1": 17.77777777777778,
+      "t2": 2.2222222222222223,
+      "t3": 73.33333333333333,
+      "none": 6.666666666666667
+    },
+    "relocation_required": {
+      "t0": 0.0,
+      "t1": 0.0,
+      "t2": 13.333333333333334,
+      "t3": 80.0,
+      "none": 6.666666666666667
+    },
+    "customer_facing": {
+      "t0": 0.0,
+      "t1": 2.2222222222222223,
+      "t2": 4.444444444444445,
+      "t3": 86.66666666666667,
+      "none": 6.666666666666667
+    },
+    "seniority": {
+      "t0": 0.0,
+      "t1": 0.0,
+      "t2": 0.0,
+      "t3": 93.33333333333333,
+      "none": 6.666666666666667
+    },
+    "salary_range": {
+      "t0": 0.0,
+      "t1": 0.0,
+      "t2": 2.2222222222222223,
+      "t3": 91.11111111111111,
+      "none": 6.666666666666667
+    }
+  },
+  "cost": {
+    "price_usd_per_1M_tokens": {
+      "input": 0.17,
+      "output": 0.36,
+      "source": "https://console.groq.com/docs/model/openai/gpt-oss-20b",
+      "checked": "2026-12-01",
+      "requested_pricing_url": "https://groq.com/pricing",
+      "pricing_url_redirected": true
+    },
+    "cascade": {
+      "n_listings": 41,
+      "prompt_tokens_per_listing": 1175.5121951219512,
+      "completion_tokens_per_listing": 267.5121951219512,
+      "estimated_usd_per_1M_listings": 296.14146341463413,
+      "bootstrap_ci95": {
+        "prompt_tokens_per_listing": [
+          1127.1439024390243,
+          1217.7012195121952
+        ],
+        "completion_tokens_per_listing": [
+          242.58170731707315,
+          293.43963414634146
+        ],
+        "estimated_usd_per_1M_listings": [
+          282.154762195122,
+          308.73883536585373
+        ]
+      }
+    },
+    "baseline": {
+      "n_listings": 41,
+      "prompt_tokens_per_listing": 1439.0975609756097,
+      "completion_tokens_per_listing": 311.0,
+      "estimated_usd_per_1M_listings": 356.6065853658537,
+      "bootstrap_ci95": {
+        "prompt_tokens_per_listing": [
+          1349.976219512195,
+          1516.9512195121952
+        ],
+        "completion_tokens_per_listing": [
+          283.3414634146341,
+          343.4762195121951
+        ],
+        "estimated_usd_per_1M_listings": [
+          337.3176219512195,
+          377.1368597560975
+        ]
+      }
+    }
+  },
+  "llm": {
+    "overall_field_call_rate_pct": 81.66666666666667,
+    "field_call_rate_pct": {
+      "work_mode": 93.33333333333333,
+      "people_management": 100.0,
+      "on_call": 2.2222222222222223,
+      "travel_required": 80.0,
+      "relocation_required": 86.66666666666667,
+      "customer_facing": 93.33333333333333,
+      "seniority": 100.0,
+      "salary_range": 97.77777777777777
+    },
+    "listings_needing_any_call_pct": 100.0,
+    "listings_successful_call_pct": 93.33333333333333,
+    "baseline_completed_pct": 97.77777777777777,
+    "tokens_used": {
+      "test_baseline_prompt": 63671,
+      "test_baseline_completion": 13475,
+      "test_t3_prompt": 49326,
+      "test_t3_completion": 11248,
+      "test_total": 137720,
+      "large_t3_total": 14552,
+      "grand_total": 152272
+    }
+  },
+  "latency_median_s_per_listing": {
+    "t1_rules": 0.005036338000536489,
+    "t2_gliner2_cpu": 7.711712002754211,
+    "t3_llm_when_called": 0.7525896549996105,
+    "baseline_llm": 0.797477070500463,
+    "t2_by_recorded_cpu_threads": {
+      "2": {
+        "n": 117,
+        "median_s": 8.361336946487427
+      },
+      "4": {
+        "n": 33,
+        "median_s": 5.345726013183594
+      }
+    }
+  },
+  "evidence_faithfulness": {
+    "t1_rules": {
+      "n": 73,
+      "faithful_n": 73,
+      "pct": 100.0
+    },
+    "t2_gliner2_raw": {
+      "n": 228,
+      "faithful_n": 59,
+      "pct": 25.87719298245614
+    },
+    "t3_llm_raw": {
+      "n": 136,
+      "faithful_n": 103,
+      "pct": 75.73529411764706
+    },
+    "baseline_llm_raw": {
+      "n": 167,
+      "faithful_n": 131,
+      "pct": 78.44311377245509
+    }
+  },
+  "t0": "No usable structured fields/JSON-LD; bypassed. Platform columns are evaluation labels only.",
+  "paired_difference_cascade_minus_baseline": {
+    "work_mode": {
+      "n": 41,
+      "mean": -0.07317073170731707,
+      "bootstrap_ci95": [
+        -0.1951219512195122,
+        0.07317073170731707
+      ]
+    },
+    "people_management": {
+      "n": 41,
+      "mean": 0.0975609756097561,
+      "bootstrap_ci95": [
+        -0.07317073170731707,
+        0.2682926829268293
+      ]
+    },
+    "on_call": {
+      "n": 41,
+      "mean": 0.024390243902439025,
+      "bootstrap_ci95": [
+        0.0,
+        0.07317073170731707
+      ]
+    },
+    "travel_required": {
+      "n": 41,
+      "mean": 0.04878048780487805,
+      "bootstrap_ci95": [
+        -0.04878048780487805,
+        0.14634146341463414
+      ]
+    },
+    "relocation_required": {
+      "n": 41,
+      "mean": -0.07317073170731707,
+      "bootstrap_ci95": [
+        -0.14634146341463414,
+        0.0
+      ]
+    },
+    "customer_facing": {
+      "n": 41,
+      "mean": -0.024390243902439025,
+      "bootstrap_ci95": [
+        -0.14634146341463414,
+        0.0975609756097561
+      ]
+    },
+    "seniority": {
+      "n": 29,
+      "mean": -0.034482758620689655,
+      "bootstrap_ci95": [
+        -0.1724137931034483,
+        0.10344827586206896
+      ]
+    },
+    "salary_range": {
+      "n": 12,
+      "mean": 0.0,
+      "bootstrap_ci95": [
+        -0.3333333333333333,
+        0.3333333333333333
+      ]
+    }
+  },
+  "paired_estimated_cost_difference_usd_per_1M_listings": {
+    "n": 41,
+    "mean": -60.465121951219515,
+    "bootstrap_ci95": [
+      -75.07796341463416,
+      -47.112798780487815
+    ]
+  },
+  "cpu_thread_probe": {
+    "runs": [
+      {
+        "listing": "3901901223",
+        "threads": 2,
+        "wall_s": 7.073509910000212,
+        "cpu_s": 13.969802223000002,
+        "peak_rss_kib": 1951444,
+        "out": {
+          "entities": {
+            "work arrangement (remote, hybrid or on-site)": [],
+            "seniority or experience level": [
+              {
+                "text": "Lead Supply Chain Project Management Specialist",
+                "confidence": 0.8838295936584473,
+                "start": 0,
+                "end": 47
+              }
+            ],
+            "salary or pay range": []
+          },
+          "work_mode": {
+            "label": "work location not stated",
+            "confidence": 0.9874728918075562
+          },
+          "seniority": {
+            "label": "lead or director level",
+            "confidence": 0.999792754650116
+          }
+        }
+      },
+      {
+        "listing": "3901901223",
+        "threads": 4,
+        "wall_s": 4.672943759000191,
+        "cpu_s": 18.598616589000002,
+        "peak_rss_kib": 1951444,
+        "out": {
+          "entities": {
+            "work arrangement (remote, hybrid or on-site)": [],
+            "seniority or experience level": [
+              {
+                "text": "Lead Supply Chain Project Management Specialist",
+                "confidence": 0.8838297128677368,
+                "start": 0,
+                "end": 47
+              }
+            ],
+            "salary or pay range": []
+          },
+          "work_mode": {
+            "label": "work location not stated",
+            "confidence": 0.9874728918075562
+          },
+          "seniority": {
+            "label": "lead or director level",
+            "confidence": 0.999792754650116
+          }
+        }
+      },
+      {
+        "listing": "3901666327",
+        "threads": 2,
+        "wall_s": 6.7950641509996785,
+        "cpu_s": 13.537439497000001,
+        "peak_rss_kib": 1951444,
+        "out": {
+          "entities": {
+            "work arrangement (remote, hybrid or on-site)": [],
+            "seniority or experience level": [],
+            "salary or pay range": [
+              {
+                "text": "competitive hourly rates",
+                "confidence": 0.8401675820350647,
+                "start": 198,
+                "end": 222
+              }
+            ]
+          },
+          "work_mode": {
+            "label": "fully remote work",
+            "confidence": 0.5570314526557922
+          },
+          "seniority": {
+            "label": "entry level junior",
+            "confidence": 0.28430333733558655
+          }
+        }
+      },
+      {
+        "listing": "3901666327",
+        "threads": 4,
+        "wall_s": 5.7160831070013955,
+        "cpu_s": 21.546561325,
+        "peak_rss_kib": 1951444,
+        "out": {
+          "entities": {
+            "work arrangement (remote, hybrid or on-site)": [],
+            "seniority or experience level": [],
+            "salary or pay range": [
+              {
+                "text": "competitive hourly rates",
+                "confidence": 0.8401675820350647,
+                "start": 198,
+                "end": 222
+              }
+            ]
+          },
+          "work_mode": {
+            "label": "fully remote work",
+            "confidence": 0.557031512260437
+          },
+          "seniority": {
+            "label": "entry level junior",
+            "confidence": 0.28430330753326416
+          }
+        }
+      },
+      {
+        "listing": "3902330665",
+        "threads": 2,
+        "wall_s": 6.32002307699986,
+        "cpu_s": 12.591897110000005,
+        "peak_rss_kib": 1951444,
+        "out": {
+          "entities": {
+            "work arrangement (remote, hybrid or on-site)": [],
+            "seniority or experience level": [
+              {
+                "text": "General Manager",
+                "confidence": 0.9974105954170227,
+                "start": 1689,
+                "end": 1704
+              },
+              {
+                "text": "Warehouse Manager",
+                "confidence": 0.968612790107727,
+                "start": 1751,
+                "end": 1768
+              }
+            ],
+            "salary or pay range": [
+              {
+                "text": "$21.00/hr",
+                "confidence": 0.9999463558197021,
+                "start": 141,
+                "end": 150
+              }
+            ]
+          },
+          "work_mode": {
+            "label": "fully remote work",
+            "confidence": 0.6903396248817444
+          },
+          "seniority": {
+            "label": "senior level",
+            "confidence": 0.9392217993736267
+          }
+        }
+      },
+      {
+        "listing": "3902330665",
+        "threads": 4,
+        "wall_s": 5.235596529000759,
+        "cpu_s": 20.777708692000004,
+        "peak_rss_kib": 1951444,
+        "out": {
+          "entities": {
+            "work arrangement (remote, hybrid or on-site)": [],
+            "seniority or experience level": [
+              {
+                "text": "General Manager",
+                "confidence": 0.9974105954170227,
+                "start": 1689,
+                "end": 1704
+              },
+              {
+                "text": "Warehouse Manager",
+                "confidence": 0.9686129093170166,
+                "start": 1751,
+                "end": 1768
+              }
+            ],
+            "salary or pay range": [
+              {
+                "text": "$21.00/hr",
+                "confidence": 0.9999463558197021,
+                "start": 141,
+                "end": 150
+              }
+            ]
+          },
+          "work_mode": {
+            "label": "fully remote work",
+            "confidence": 0.6903396248817444
+          },
+          "seniority": {
+            "label": "senior level",
+            "confidence": 0.9392217993736267
+          }
+        }
+      },
+      {
+        "listing": "3889288022",
+        "threads": 2,
+        "wall_s": 3.876272791001611,
+        "cpu_s": 7.76264802999998,
+        "peak_rss_kib": 1951444,
+        "out": {
+          "entities": {
+            "work arrangement (remote, hybrid or on-site)": [],
+            "seniority or experience level": [
+              {
+                "text": "ESH&Q Manager 5",
+                "confidence": 0.6268826723098755,
+                "start": 0,
+                "end": 15
+              },
+              {
+                "text": "ESH Manager",
+                "confidence": 0.5832189321517944,
+                "start": 1337,
+                "end": 1348
+              },
+              {
+                "text": "ESH Manager",
+                "confidence": 0.5300105810165405,
+                "start": 1548,
+                "end": 1559
+              }
+            ],
+            "salary or pay range": []
+          },
+          "work_mode": {
+            "label": "work location not stated",
+            "confidence": 0.6591054201126099
+          },
+          "seniority": {
+            "label": "senior level",
+            "confidence": 0.7856117486953735
+          }
+        }
+      },
+      {
+        "listing": "3889288022",
+        "threads": 4,
+        "wall_s": 2.778970686998946,
+        "cpu_s": 11.089420383000004,
+        "peak_rss_kib": 1951444,
+        "out": {
+          "entities": {
+            "work arrangement (remote, hybrid or on-site)": [],
+            "seniority or experience level": [
+              {
+                "text": "ESH&Q Manager 5",
+                "confidence": 0.6268828511238098,
+                "start": 0,
+                "end": 15
+              },
+              {
+                "text": "ESH Manager",
+                "confidence": 0.5832189917564392,
+                "start": 1337,
+                "end": 1348
+              },
+              {
+                "text": "ESH Manager",
+                "confidence": 0.5300106406211853,
+                "start": 1548,
+                "end": 1559
+              }
+            ],
+            "salary or pay range": []
+          },
+          "work_mode": {
+            "label": "work location not stated",
+            "confidence": 0.6591054201126099
+          },
+          "seniority": {
+            "label": "senior level",
+            "confidence": 0.7856117486953735
+          }
+        }
+      },
+      {
+        "listing": "3904035186",
+        "threads": 2,
+        "wall_s": 4.401349954998295,
+        "cpu_s": 8.817239319999999,
+        "peak_rss_kib": 1951444,
+        "out": {
+          "entities": {
+            "work arrangement (remote, hybrid or on-site)": [],
+            "seniority or experience level": [
+              {
+                "text": "OTCHS 1st shift",
+                "confidence": 0.5939133167266846,
+                "start": 795,
+                "end": 810
+              }
+            ],
+            "salary or pay range": []
+          },
+          "work_mode": {
+            "label": "on-site work",
+            "confidence": 0.9249317049980164
+          },
+          "seniority": {
+            "label": "entry level junior",
+            "confidence": 0.5643830299377441
+          }
+        }
+      },
+      {
+        "listing": "3904035186",
+        "threads": 4,
+        "wall_s": 3.001266489000045,
+        "cpu_s": 11.970296898000015,
+        "peak_rss_kib": 1951444,
+        "out": {
+          "entities": {
+            "work arrangement (remote, hybrid or on-site)": [],
+            "seniority or experience level": [
+              {
+                "text": "OTCHS 1st shift",
+                "confidence": 0.5939132571220398,
+                "start": 795,
+                "end": 810
+              }
+            ],
+            "salary or pay range": []
+          },
+          "work_mode": {
+            "label": "on-site work",
+            "confidence": 0.9249317049980164
+          },
+          "seniority": {
+            "label": "entry level junior",
+            "confidence": 0.5643830299377441
+          }
+        }
+      }
+    ],
+    "summary": {
+      "2": {
+        "median_wall_s": 6.32002307699986,
+        "range_wall_s": [
+          3.876272791001611,
+          7.073509910000212
+        ]
+      },
+      "4": {
+        "median_wall_s": 4.672943759000191,
+        "range_wall_s": [
+          2.778970686998946,
+          5.7160831070013955
+        ]
+      }
+    },
+    "loadavg": [
+      7.87255859375,
+      8.33642578125,
+      9.142578125
+    ],
+    "peak_rss_kib": 1951444,
+    "note": "Five alternating runs per thread count, same five real inputs, platform fields, CPU float32, shared machine."
+  },
+  "precompute_run": {
+    "n_sample": 300,
+    "n_large": 1000,
+    "wall_s": 2575.7,
+    "peak_rss_kib": 2151464
+  },
+  "failure_examples": [
+    {
+      "job_id": "3902759469",
+      "title": "Software Developer",
+      "field": "seniority",
+      "tier": "t2",
+      "pred": "senior",
+      "evidence": "SR Software Dev",
+      "gold": "junior",
+      "confidence": 0.9999936819076538,
+      "accepted_by_cascade": false
+    },
+    {
+      "job_id": "3902759469",
+      "title": "Software Developer",
+      "field": "salary_range",
+      "tier": "t1",
+      "pred": {
+        "min": 60.0,
+        "max": 65.0,
+        "currency": "USD",
+        "period": "monthly"
+      },
+      "evidence": "$60 to $65",
+      "gold": {
+        "min": 60.0,
+        "max": 65.0,
+        "currency": "USD",
+        "period": "hourly"
+      },
+      "confidence": 0.95,
+      "accepted_by_cascade": false
+    },
+    {
+      "job_id": "3891280212",
+      "title": "Finance & Accounting Professional 3",
+      "field": "travel_required",
+      "tier": "t2",
+      "pred": "yes",
+      "evidence": "Due to business needs and client space, US Citizenship is required.",
+      "gold": "unknown",
+      "confidence": 0.9235044121742249,
+      "accepted_by_cascade": false
+    },
+    {
+      "job_id": "3901390160",
+      "title": "Corporate Fleet Trainer",
+      "field": "work_mode",
+      "tier": "t2",
+      "pred": "remote",
+      "evidence": "Develop and write training programs, including outline, text, handouts, and tests, and designs laboratory exercises, including remote/online training sessions.",
+      "gold": "not_marked_remote",
+      "confidence": 0.9065189361572266,
+      "accepted_by_cascade": false
+    },
+    {
+      "job_id": "3906256600",
+      "title": "Project Manager (Remote)",
+      "field": "people_management",
+      "tier": "t1",
+      "pred": "manages_people",
+      "evidence": "Direct Reports",
+      "gold": "unknown",
+      "confidence": 0.9,
+      "accepted_by_cascade": false
+    }
+  ],
+  "sample_platform_diagnostics": {
+    "t1": {
+      "work_mode": {
+        "n": 300,
+        "correct": 56,
+        "accuracy": 0.18666666666666668,
+        "metric_label": "platform proxy match rate",
+        "acc_ci95": [
+          0.14663682127589442,
+          0.23461972818935325
+        ],
+        "macro_f1": 0.22927810542678187,
+        "f1_ci95_bootstrap": [
+          0.16028545658427185,
+          0.2838201208513708
+        ],
+        "known_n": 63,
+        "known_precision": 0.8888888888888888,
+        "known_precision_ci95": [
+          0.7879511971626006,
+          0.9451252103441016
+        ],
+        "unknown_rate": 0.79,
+        "unresolved_n": 0,
+        "dealbreaker": true,
+        "low_confidence": false
+      },
+      "seniority": {
+        "n": 233,
+        "correct": 70,
+        "accuracy": 0.30042918454935624,
+        "metric_label": "platform proxy match rate",
+        "acc_ci95": [
+          0.24518987571490752,
+          0.3621426199277498
+        ],
+        "macro_f1": 0.28087801350048214,
+        "f1_ci95_bootstrap": [
+          0.22554121904601293,
+          0.3341052587566874
+        ],
+        "known_n": 154,
+        "known_precision": 0.45454545454545453,
+        "known_precision_ci95": [
+          0.3779631387413068,
+          0.5333403452578416
+        ],
+        "unknown_rate": 0.3390557939914163,
+        "unresolved_n": 0,
+        "dealbreaker": false,
+        "low_confidence": false
+      },
+      "salary_range": {
+        "n": 92,
+        "correct": 36,
+        "accuracy": 0.391304347826087,
+        "metric_label": "platform proxy match rate",
+        "acc_ci95": [
+          0.2978546577810812,
+          0.4934676907606794
+        ],
+        "macro_f1": 0.3691756272401434,
+        "f1_ci95_bootstrap": [
+          0.29508196721311475,
+          0.44170850655580424
+        ],
+        "known_n": 42,
+        "known_precision": 0.8571428571428571,
+        "known_precision_ci95": [
+          0.7215861764782122,
+          0.9328412431581007
+        ],
+        "unknown_rate": 0.5434782608695652,
+        "unresolved_n": 0,
+        "dealbreaker": false,
+        "low_confidence": false
+      }
+    },
+    "t2": {
+      "work_mode": {
+        "n": 300,
+        "correct": 53,
+        "accuracy": 0.17666666666666667,
+        "metric_label": "platform proxy match rate",
+        "acc_ci95": [
+          0.13767606902581717,
+          0.2238333490393852
+        ],
+        "macro_f1": 0.20682287061597407,
+        "f1_ci95_bootstrap": [
+          0.14899524495112731,
+          0.2594940893474723
+        ],
+        "known_n": 70,
+        "known_precision": 0.7571428571428571,
+        "known_precision_ci95": [
+          0.6450473904731996,
+          0.8424826738807688
+        ],
+        "unknown_rate": 0.7666666666666666,
+        "unresolved_n": 0,
+        "dealbreaker": true,
+        "low_confidence": false
+      },
+      "seniority": {
+        "n": 233,
+        "correct": 48,
+        "accuracy": 0.20600858369098712,
+        "metric_label": "platform proxy match rate",
+        "acc_ci95": [
+          0.15904854710751648,
+          0.2625057744305917
+        ],
+        "macro_f1": 0.21095964031331832,
+        "f1_ci95_bootstrap": [
+          0.154698582102744,
+          0.2686807725437019
+        ],
+        "known_n": 126,
+        "known_precision": 0.38095238095238093,
+        "known_precision_ci95": [
+          0.3008696170573195,
+          0.4680796257123322
+        ],
+        "unknown_rate": 0.45922746781115875,
+        "unresolved_n": 0,
+        "dealbreaker": false,
+        "low_confidence": false
+      },
+      "salary_range": {
+        "n": 92,
+        "correct": 12,
+        "accuracy": 0.13043478260869565,
+        "metric_label": "platform proxy match rate",
+        "acc_ci95": [
+          0.07621405253905902,
+          0.2142819325029269
+        ],
+        "macro_f1": 0.11985018726591759,
+        "f1_ci95_bootstrap": [
+          0.07017543859649122,
+          0.1694915254237288
+        ],
+        "known_n": 14,
+        "known_precision": 0.8571428571428571,
+        "known_precision_ci95": [
+          0.600580922361363,
+          0.9599069262620787
+        ],
+        "unknown_rate": 0.8478260869565217,
+        "unresolved_n": 0,
+        "dealbreaker": false,
+        "low_confidence": false
+      }
+    }
+  },
+  "large": {
+    "n": 1000,
+    "seed": 20261201,
+    "t3_call_cap": 15,
+    "t3_calls": 15,
+    "t3_attempts": 15,
+    "t3_tokens": {
+      "prompt": 12842,
+      "completion": 1710,
+      "total": 14552
+    },
+    "llm_errors": [],
+    "scores": {
+      "work_mode": {
+        "n": 1000,
+        "correct": 140,
+        "accuracy": 0.14,
+        "metric_label": "platform proxy match rate",
+        "acc_ci95": [
+          0.11986822971832733,
+          0.16288713726387388
+        ],
+        "macro_f1": 0.18654848627996987,
+        "f1_ci95_bootstrap": [
+          0.1505340607882398,
+          0.2183899841200866
+        ],
+        "known_n": 145,
+        "known_precision": 0.9655172413793104,
+        "known_precision_ci95": [
+          0.9218214944358345,
+          0.9851829989316112
+        ],
+        "unknown_rate": 0.855,
+        "unresolved_n": 845,
+        "dealbreaker": true,
+        "low_confidence": false
+      },
+      "seniority": {
+        "n": 772,
+        "correct": 3,
+        "accuracy": 0.0038860103626943004,
+        "metric_label": "platform proxy match rate",
+        "acc_ci95": [
+          0.0013224315615965303,
+          0.011362631987457811
+        ],
+        "macro_f1": 0.0069904701434552186,
+        "f1_ci95_bootstrap": [
+          0.0,
+          0.017212495475429142
+        ],
+        "known_n": 5,
+        "known_precision": 0.6,
+        "known_precision_ci95": [
+          0.23071993220883708,
+          0.8823817688407467
+        ],
+        "unknown_rate": 0.9935233160621761,
+        "unresolved_n": 761,
+        "dealbreaker": false,
+        "low_confidence": false
+      },
+      "salary_range": {
+        "n": 301,
+        "correct": 42,
+        "accuracy": 0.13953488372093023,
+        "metric_label": "platform proxy match rate",
+        "acc_ci95": [
+          0.10491512866963779,
+          0.1832397688246675
+        ],
+        "macro_f1": 0.13635265700483093,
+        "f1_ci95_bootstrap": [
+          0.10700934563764017,
+          0.16581799442417194
+        ],
+        "known_n": 46,
+        "known_precision": 0.9130434782608695,
+        "known_precision_ci95": [
+          0.796750643647758,
+          0.9656646881232924
+        ],
+        "unknown_rate": 0.8471760797342193,
+        "unresolved_n": 250,
+        "dealbreaker": false,
+        "low_confidence": false
+      }
+    },
+    "rules": {
+      "work_mode": {
+        "n": 1000,
+        "correct": 223,
+        "accuracy": 0.223,
+        "metric_label": "platform proxy match rate",
+        "acc_ci95": [
+          0.1982876964779375,
+          0.2498324053389229
+        ],
+        "macro_f1": 0.25355054302422725,
+        "f1_ci95_bootstrap": [
+          0.22122897634965505,
+          0.28480457728626185
+        ],
+        "known_n": 256,
+        "known_precision": 0.87109375,
+        "known_precision_ci95": [
+          0.8244949303034488,
+          0.906719778965583
+        ],
+        "unknown_rate": 0.744,
+        "unresolved_n": 0,
+        "dealbreaker": true,
+        "low_confidence": false
+      },
+      "seniority": {
+        "n": 772,
+        "correct": 252,
+        "accuracy": 0.32642487046632124,
+        "metric_label": "platform proxy match rate",
+        "acc_ci95": [
+          0.2942776809910175,
+          0.36029098354050537
+        ],
+        "macro_f1": 0.37598715289100587,
+        "f1_ci95_bootstrap": [
+          0.3216681092481408,
+          0.4157585362333498
+        ],
+        "known_n": 529,
+        "known_precision": 0.4763705103969754,
+        "known_precision_ci95": [
+          0.434133143559915,
+          0.518948597805624
+        ],
+        "unknown_rate": 0.31476683937823835,
+        "unresolved_n": 0,
+        "dealbreaker": false,
+        "low_confidence": false
+      },
+      "salary_range": {
+        "n": 301,
+        "correct": 143,
+        "accuracy": 0.4750830564784053,
+        "metric_label": "platform proxy match rate",
+        "acc_ci95": [
+          0.4193367048552379,
+          0.5314574124830781
+        ],
+        "macro_f1": 0.42513484358144554,
+        "f1_ci95_bootstrap": [
+          0.37601856489829844,
+          0.4690159628892207
+        ],
+        "known_n": 184,
+        "known_precision": 0.7771739130434783,
+        "known_precision_ci95": [
+          0.7117243014071393,
+          0.8312864054863285
+        ],
+        "unknown_rate": 0.38870431893687707,
+        "unresolved_n": 0,
+        "dealbreaker": false,
+        "low_confidence": false
+      }
+    },
+    "gliner": {
+      "work_mode": {
+        "n": 1000,
+        "correct": 266,
+        "accuracy": 0.266,
+        "metric_label": "platform proxy match rate",
+        "acc_ci95": [
+          0.2395462548357791,
+          0.29424473370265175
+        ],
+        "macro_f1": 0.28176209181446654,
+        "f1_ci95_bootstrap": [
+          0.25260101206008345,
+          0.310326172405604
+        ],
+        "known_n": 332,
+        "known_precision": 0.8012048192771084,
+        "known_precision_ci95": [
+          0.7549367465530398,
+          0.8405820932809772
+        ],
+        "unknown_rate": 0.6679999999999999,
+        "unresolved_n": 0,
+        "dealbreaker": true,
+        "low_confidence": false
+      },
+      "seniority": {
+        "n": 772,
+        "correct": 200,
+        "accuracy": 0.25906735751295334,
+        "metric_label": "platform proxy match rate",
+        "acc_ci95": [
+          0.22940785565671806,
+          0.291112827946739
+        ],
+        "macro_f1": 0.31156169894934616,
+        "f1_ci95_bootstrap": [
+          0.2508965603993307,
+          0.3548085697044369
+        ],
+        "known_n": 554,
+        "known_precision": 0.36101083032490977,
+        "known_precision_ci95": [
+          0.3220992297032542,
+          0.40183674065105424
+        ],
+        "unknown_rate": 0.2823834196891192,
+        "unresolved_n": 0,
+        "dealbreaker": false,
+        "low_confidence": false
+      },
+      "salary_range": {
+        "n": 301,
+        "correct": 41,
+        "accuracy": 0.1362126245847176,
+        "metric_label": "platform proxy match rate",
+        "acc_ci95": [
+          0.1020188773415048,
+          0.17957523579790927
+        ],
+        "macro_f1": 0.13225030084235861,
+        "f1_ci95_bootstrap": [
+          0.10308810434501042,
+          0.16032677130442494
+        ],
+        "known_n": 46,
+        "known_precision": 0.8913043478260869,
+        "known_precision_ci95": [
+          0.7696189698736853,
+          0.9526692391725731
+        ],
+        "unknown_rate": 0.8471760797342193,
+        "unresolved_n": 0,
+        "dealbreaker": false,
+        "low_confidence": false
+      }
+    },
+    "tier_mix_pct": {
+      "work_mode": {
+        "t0": 0.0,
+        "t1": 4.5,
+        "t2": 9.8,
+        "t3": 1.2,
+        "none": 84.5
+      },
+      "seniority": {
+        "t0": 0.0,
+        "t1": 0.0,
+        "t2": 0.0,
+        "t3": 1.5,
+        "none": 98.5
+      },
+      "salary_range": {
+        "t0": 0.0,
+        "t1": 0.0,
+        "t2": 6.3,
+        "t3": 1.5,
+        "none": 92.2
+      }
+    },
+    "unresolved_fields_pct": 91.73333333333333
+  },
+  "run": {
+    "wall_s": 177.88345442799982,
+    "peak_rss_kib": 83368,
+    "command": ".venv/bin/python -m eval.eval_fields --test-n 45 --large 1000 --t3-cap-large 15"
+  },
+  "verification": {
+    "pytest": "44 passed in 0.31s (.venv/bin/python -m pytest tests/test_extract.py -q)",
+    "ruff": "All checks passed (.venv/bin/ruff check extract/ eval/eval_fields.py eval/labels/consensus.py tests/test_extract.py)",
+    "environment_file": "results/part_b_environment.json"
+  }
+}

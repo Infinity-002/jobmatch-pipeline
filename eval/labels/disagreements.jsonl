@@ -1,0 +1,72 @@
+{"job_id": "3901901223", "disagreements": {"people_management": {"votes": {"agent1": "manages_people", "agent2": "ic", "agent3": "ic"}, "accepted": "ic", "missing": []}}}
+{"job_id": "3901666327", "disagreements": {"customer_facing": {"votes": {"agent1": "unknown", "agent2": "yes", "agent3": "yes"}, "accepted": "yes", "missing": []}}}
+{"job_id": "3887499512", "disagreements": {"customer_facing": {"votes": {"agent1": "unknown", "agent2": "unknown", "agent3": "yes"}, "accepted": "unknown", "missing": []}}}
+{"job_id": "3901960223", "disagreements": {"travel_required": {"votes": {"agent1": "unknown", "agent2": "yes", "agent3": "yes"}, "accepted": "yes", "missing": []}}}
+{"job_id": "3880180438", "disagreements": {"travel_required": {"votes": {"agent1": "unknown", "agent2": "yes", "agent3": "yes"}, "accepted": "yes", "missing": []}}}
+{"job_id": "3902742435", "disagreements": {"customer_facing": {"votes": {"agent1": "unknown", "agent2": "yes", "agent3": "yes"}, "accepted": "yes", "missing": []}}}
+{"job_id": "3905302270", "disagreements": {"travel_required": {"votes": {"agent1": "unknown", "agent2": "unknown", "agent3": "yes"}, "accepted": "unknown", "missing": []}}}
+{"job_id": "3898169011", "disagreements": {"people_management": {"votes": {"agent1": "ic", "agent2": "manages_people", "agent3": "ic"}, "accepted": "ic", "missing": []}}}
+{"job_id": "3901947157", "disagreements": {"people_management": {"votes": {"agent1": "manages_people", "agent2": "ic", "agent3": "ic"}, "accepted": "ic", "missing": []}, "customer_facing": {"votes": {"agent1": "unknown", "agent2": "yes", "agent3": "yes"}, "accepted": "yes", "missing": []}}}
+{"job_id": "3902843672", "disagreements": {"people_management": {"votes": {"agent1": "unknown", "agent2": "manages_people", "agent3": "unknown"}, "accepted": "unknown", "missing": []}}}
+{"job_id": "3905214004", "disagreements": {"relocation_required": {"votes": {"agent1": "unknown", "agent2": "yes", "agent3": "unknown"}, "accepted": "unknown", "missing": []}}}
+{"job_id": "3905874923", "disagreements": {"customer_facing": {"votes": {"agent1": "unknown", "agent2": "yes", "agent3": "yes"}, "accepted": "yes", "missing": []}}}
+{"job_id": "3904404255", "disagreements": {"people_management": {"votes": {"agent1": "ic", "agent2": "unknown", "agent3": "unknown"}, "accepted": "unknown", "missing": []}}}
+{"job_id": "3900961668", "disagreements": {"travel_required": {"votes": {"agent1": "unknown", "agent2": "yes", "agent3": "yes"}, "accepted": "yes", "missing": []}}}
+{"job_id": "3900978749", "disagreements": {"travel_required": {"votes": {"agent1": "unknown", "agent2": "yes", "agent3": "yes"}, "accepted": "yes", "missing": []}}}
+{"job_id": "3900981557", "disagreements": {"customer_facing": {"votes": {"agent1": "yes", "agent2": "yes", "agent3": "unknown"}, "accepted": "yes", "missing": []}}}
+{"job_id": "3904991629", "disagreements": {"people_management": {"votes": {"agent1": "manages_people", "agent2": "manages_people", "agent3": "ic"}, "accepted": "manages_people", "missing": []}}}
+{"job_id": "3902735565", "disagreements": {"people_management": {"votes": {"agent1": "unknown", "agent2": "ic", "agent3": "ic"}, "accepted": "ic", "missing": []}}}
+{"job_id": "3904077212", "disagreements": {"travel_required": {"votes": {"agent1": "yes", "agent2": "unknown", "agent3": "unknown"}, "accepted": "unknown", "missing": []}}}
+{"job_id": "3889140638", "disagreements": {"travel_required": {"votes": {"agent1": "yes", "agent2": "yes", "agent3": "unknown"}, "accepted": "yes", "missing": []}}}
+{"job_id": "3906230606", "disagreements": {"travel_required": {"votes": {"agent1": "unknown", "agent2": "yes", "agent3": "unknown"}, "accepted": "unknown", "missing": []}}}
+{"job_id": "3904963336", "disagreements": {"people_management": {"votes": {"agent1": "unknown", "agent2": "ic", "agent3": "ic"}, "accepted": "ic", "missing": []}, "customer_facing": {"votes": {"agent1": "unknown", "agent2": "yes", "agent3": "unknown"}, "accepted": "unknown", "missing": []}}}
+{"job_id": "3885863421", "disagreements": {"travel_required": {"votes": {"agent1": "yes", "agent2": "unknown", "agent3": "unknown"}, "accepted": "unknown", "missing": []}}}
+{"job_id": "3888030088", "disagreements": {"people_management": {"votes": {"agent2": "manages_people", "agent3": "manages_people"}, "accepted": "manages_people", "missing": ["agent1"]}}}
+{"job_id": "3902740483", "disagreements": {"people_management": {"votes": {"agent1": "ic", "agent2": "manages_people", "agent3": "unknown"}, "accepted": null, "missing": []}, "travel_required": {"votes": {"agent1": "yes", "agent2": "yes", "agent3": "unknown"}, "accepted": "yes", "missing": []}}}
+{"job_id": "3906255474", "disagreements": {"customer_facing": {"votes": {"agent1": "unknown", "agent2": "yes", "agent3": "yes"}, "accepted": "yes", "missing": []}}}
+{"job_id": "3902332905", "disagreements": {"people_management": {"votes": {"agent1": "unknown", "agent2": "ic", "agent3": "ic"}, "accepted": "ic", "missing": []}, "customer_facing": {"votes": {"agent1": "unknown", "agent2": "yes", "agent3": "unknown"}, "accepted": "unknown", "missing": []}}}
+{"job_id": "3888030010", "disagreements": {"on_call": {"votes": {"agent1": "unknown", "agent2": "yes", "agent3": "unknown"}, "accepted": "unknown", "missing": []}}}
+{"job_id": "3895596969", "disagreements": {"customer_facing": {"votes": {"agent1": "unknown", "agent2": "yes", "agent3": "yes"}, "accepted": "yes", "missing": []}}}
+{"job_id": "3895558391", "disagreements": {"travel_required": {"votes": {"agent1": "unknown", "agent2": "yes", "agent3": "unknown"}, "accepted": "unknown", "missing": []}}}
+{"job_id": "3891268145", "disagreements": {"customer_facing": {"votes": {"agent1": "unknown", "agent2": "unknown", "agent3": "yes"}, "accepted": "unknown", "missing": []}}}
+{"job_id": "3905244668", "disagreements": {"travel_required": {"votes": {"agent1": "unknown", "agent2": "yes", "agent3": "unknown"}, "accepted": "unknown", "missing": []}}}
+{"job_id": "3886486123", "disagreements": {"customer_facing": {"votes": {"agent1": "unknown", "agent2": "yes", "agent3": "yes"}, "accepted": "yes", "missing": []}}}
+{"job_id": "3906230660", "disagreements": {"customer_facing": {"votes": {"agent1": "yes", "agent2": "unknown", "agent3": "unknown"}, "accepted": "unknown", "missing": []}}}
+{"job_id": "3902738082", "disagreements": {"people_management": {"votes": {"agent1": "unknown", "agent2": "manages_people", "agent3": "ic"}, "accepted": null, "missing": []}, "travel_required": {"votes": {"agent1": "unknown", "agent2": "yes", "agent3": "yes"}, "accepted": "yes", "missing": []}, "customer_facing": {"votes": {"agent1": "unknown", "agent2": "yes", "agent3": "unknown"}, "accepted": "unknown", "missing": []}}}
+{"job_id": "3906250525", "disagreements": {"customer_facing": {"votes": {"agent1": "unknown", "agent2": "yes", "agent3": "yes"}, "accepted": "yes", "missing": []}}}
+{"job_id": "3902783891", "disagreements": {"customer_facing": {"votes": {"agent1": "unknown", "agent2": "yes", "agent3": "unknown"}, "accepted": "unknown", "missing": []}}}
+{"job_id": "3889415881", "disagreements": {"customer_facing": {"votes": {"agent1": "unknown", "agent2": "yes", "agent3": "unknown"}, "accepted": "unknown", "missing": []}}}
+{"job_id": "3895805357", "disagreements": {"travel_required": {"votes": {"agent1": "unknown", "agent2": "yes", "agent3": "unknown"}, "accepted": "unknown", "missing": []}}}
+{"job_id": "3901628311", "disagreements": {"people_management": {"votes": {"agent1": "unknown", "agent2": "ic", "agent3": "ic"}, "accepted": "ic", "missing": []}}}
+{"job_id": "3905366538", "disagreements": {"people_management": {"votes": {"agent1": "manages_people", "agent2": "manages_people", "agent3": "ic"}, "accepted": "manages_people", "missing": []}}}
+{"job_id": "3885855740", "disagreements": {"people_management": {"votes": {"agent1": "manages_people", "agent2": "manages_people", "agent3": "unknown"}, "accepted": "manages_people", "missing": []}}}
+{"job_id": "3904409662", "disagreements": {"travel_required": {"votes": {"agent1": "unknown", "agent2": "yes", "agent3": "yes"}, "accepted": "yes", "missing": []}}}
+{"job_id": "3884431794", "disagreements": {"customer_facing": {"votes": {"agent1": "yes", "agent2": "yes", "agent3": "unknown"}, "accepted": "yes", "missing": []}}}
+{"job_id": "3902354190", "disagreements": {"people_management": {"votes": {"agent1": "unknown", "agent2": "manages_people", "agent3": "ic"}, "accepted": null, "missing": []}}}
+{"job_id": "3889423017", "disagreements": {"relocation_required": {"votes": {"agent1": "yes", "agent2": "yes", "agent3": "unknown"}, "accepted": "yes", "missing": []}, "customer_facing": {"votes": {"agent1": "unknown", "agent2": "yes", "agent3": "unknown"}, "accepted": "unknown", "missing": []}}}
+{"job_id": "3906228492", "disagreements": {"travel_required": {"votes": {"agent1": "unknown", "agent2": "yes", "agent3": "yes"}, "accepted": "yes", "missing": []}}}
+{"job_id": "3904388294", "disagreements": {"customer_facing": {"votes": {"agent1": "yes", "agent2": "yes", "agent3": "unknown"}, "accepted": "yes", "missing": []}}}
+{"job_id": "3903829232", "disagreements": {"customer_facing": {"votes": {"agent1": "unknown", "agent2": "yes", "agent3": "yes"}, "accepted": "yes", "missing": []}}}
+{"job_id": "3906247802", "disagreements": {"customer_facing": {"votes": {"agent1": "yes", "agent2": "yes", "agent3": "unknown"}, "accepted": "yes", "missing": []}}}
+{"job_id": "3902831715", "disagreements": {"customer_facing": {"votes": {"agent1": "unknown", "agent2": "yes", "agent3": "yes"}, "accepted": "yes", "missing": []}}}
+{"job_id": "3889276940", "disagreements": {"travel_required": {"votes": {"agent1": "yes", "agent2": "yes", "agent3": "unknown"}, "accepted": "yes", "missing": []}}}
+{"job_id": "3904391079", "disagreements": {"travel_required": {"votes": {"agent1": "unknown", "agent2": "yes", "agent3": "unknown"}, "accepted": "unknown", "missing": []}}}
+{"job_id": "3888033513", "disagreements": {"travel_required": {"votes": {"agent1": "yes", "agent2": "yes", "agent3": "unknown"}, "accepted": "yes", "missing": []}}}
+{"job_id": "3905201368", "disagreements": {"people_management": {"votes": {"agent1": "unknown", "agent2": "ic", "agent3": "unknown"}, "accepted": "unknown", "missing": []}}}
+{"job_id": "3895533608", "disagreements": {"customer_facing": {"votes": {"agent1": "yes", "agent2": "yes", "agent3": "unknown"}, "accepted": "yes", "missing": []}}}
+{"job_id": "3904999814", "disagreements": {"travel_required": {"votes": {"agent1": "unknown", "agent2": "yes", "agent3": "yes"}, "accepted": "yes", "missing": []}}}
+{"job_id": "3894958208", "disagreements": {"travel_required": {"votes": {"agent1": "unknown", "agent2": "yes", "agent3": "unknown"}, "accepted": "unknown", "missing": []}}}
+{"job_id": "3891282789", "disagreements": {"customer_facing": {"votes": {"agent1": "unknown", "agent2": "yes", "agent3": "yes"}, "accepted": "yes", "missing": []}}}
+{"job_id": "3886463321", "disagreements": {"customer_facing": {"votes": {"agent1": "unknown", "agent2": "yes", "agent3": "yes"}, "accepted": "yes", "missing": []}}}
+{"job_id": "3895491140", "disagreements": {"customer_facing": {"votes": {"agent1": "unknown", "agent2": "yes", "agent3": "yes"}, "accepted": "yes", "missing": []}}}
+{"job_id": "3902834311", "disagreements": {"customer_facing": {"votes": {"agent1": "unknown", "agent2": "unknown", "agent3": "yes"}, "accepted": "unknown", "missing": []}}}
+{"job_id": "3898156577", "disagreements": {"people_management": {"votes": {"agent1": "manages_people", "agent2": "unknown", "agent3": "manages_people"}, "accepted": "manages_people", "missing": []}}}
+{"job_id": "3903471555", "disagreements": {"customer_facing": {"votes": {"agent1": "unknown", "agent2": "yes", "agent3": "yes"}, "accepted": "yes", "missing": []}}}
+{"job_id": "3887480233", "disagreements": {"people_management": {"votes": {"agent1": "unknown", "agent2": "ic", "agent3": "ic"}, "accepted": "ic", "missing": []}}}
+{"job_id": "3889740421", "disagreements": {"people_management": {"votes": {"agent1": "unknown", "agent2": "manages_people", "agent3": "manages_people"}, "accepted": "manages_people", "missing": []}, "on_call": {"votes": {"agent1": "unknown", "agent2": "yes", "agent3": "unknown"}, "accepted": "unknown", "missing": []}}}
+{"job_id": "3903893654", "disagreements": {"customer_facing": {"votes": {"agent1": "yes", "agent2": "yes", "agent3": "unknown"}, "accepted": "yes", "missing": []}}}
+{"job_id": "3895537676", "disagreements": {"people_management": {"votes": {"agent1": "unknown", "agent2": "ic", "agent3": "unknown"}, "accepted": "unknown", "missing": []}}}
+{"job_id": "3905296215", "disagreements": {"travel_required": {"votes": {"agent1": "unknown", "agent2": "yes", "agent3": "unknown"}, "accepted": "unknown", "missing": []}}}
+{"job_id": "3906226254", "disagreements": {"people_management": {"votes": {"agent1": "unknown", "agent2": "unknown", "agent3": "ic"}, "accepted": "unknown", "missing": []}, "travel_required": {"votes": {"agent1": "unknown", "agent2": "yes", "agent3": "unknown"}, "accepted": "unknown", "missing": []}}}
+{"job_id": "3889443748", "disagreements": {"travel_required": {"votes": {"agent1": "unknown", "agent2": "yes", "agent3": "yes"}, "accepted": "yes", "missing": []}}}
+{"job_id": "3902339909", "disagreements": {"people_management": {"votes": {"agent1": "unknown", "agent2": "ic", "agent3": "unknown"}, "accepted": "unknown", "missing": []}}}
