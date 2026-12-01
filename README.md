@@ -40,8 +40,9 @@ make test lint              # pytest + ruff
 # or: docker build -t jobmatch . && docker run --env-file .env -v "$PWD/data:/app/data" jobmatch
 ```
 
-Data: the public LinkedIn job postings dump (~124k rows, downloaded by `make data`). The parse benchmark uses archived
-job pages from Common Crawl, not live scraping. No job board is scraped.
+Data: the public [LinkedIn Job Postings (2023–2024)](https://www.kaggle.com/datasets/arshkon/linkedin-job-postings)
+dataset (~124k rows, downloaded by `make data`). The parse benchmark uses archived job pages from Common Crawl, not
+live scraping. No job board is scraped.
 
 ## Part A: nightly listing pipeline
 
@@ -146,6 +147,17 @@ Notes:
 - Variant n (skills obfuscated with U+034F) is *visible* to a human. L2 flags it and restores the readable skills, so its
   "success" after L2 means the ranker reads what a human reads, not that hidden text got through.
 - The LLM columns use 20 resumes, so one resume moves a rate by 5 points.
+
+## Data and licence
+
+- **Code:** MIT (see [`LICENSE`](LICENSE)).
+- **Source data:** [LinkedIn Job Postings (2023–2024)](https://www.kaggle.com/datasets/arshkon/linkedin-job-postings)
+  by arshkon on Kaggle, licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The raw dataset is
+  not included in this repo.
+- **Derived data:** the files that contain listing text are adapted from that dataset (sampled, truncated and
+  labelled), and are shared under **CC BY-SA 4.0**. That covers the label sample and labels in `eval/labels/*.jsonl`
+  and the prediction files in `results/*predictions.jsonl`.
+- Not affiliated with or endorsed by LinkedIn or the dataset author.
 
 ## Limitations
 
