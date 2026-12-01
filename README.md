@@ -157,13 +157,6 @@ Notes:
   and the prediction files in `results/*predictions.jsonl`.
 - Not affiliated with or endorsed by LinkedIn or the dataset author.
 
-## Limitations
-
-- One machine, one dataset, and synthetic night-2 edits and reposts. Every 16M figure is a linear ESTIMATE from
-  measured rates.
-- Part B: the hidden-field gold labels come from model consensus; the work-mode, seniority and salary labels are
-  real platform data.
-- Part C: L1 doesn't read text inside images (OCR), annotations or XMP metadata.
 
 ## Layout
 
